@@ -1,0 +1,66 @@
+goos: windows
+goarch: amd64
+pkg: example.com/gocourse/ds02
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkTightSequential      	     434	    543397 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential      	     442	    544739 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential      	     438	    540182 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential      	     438	    541808 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential      	     438	    554092 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-2    	     428	    548253 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-2    	     433	    541442 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-2    	     436	    543001 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-2    	     427	    543397 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-2    	     440	    545174 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-4    	     434	    544750 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-4    	     438	    546362 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-4    	     452	    543188 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-4    	     433	    551950 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightSequential-4    	     444	    537466 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential     	     255	   1124022 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential     	     258	   1018521 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential     	     213	    997826 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential     	     213	   1082253 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential     	     243	    978803 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-2   	     222	   1009425 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-2   	     219	    997034 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-2   	     253	   1091926 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-2   	     212	   1147405 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-2   	     214	    986285 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-4   	     220	   1073905 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-4   	     228	   1148461 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-4   	     210	   1070041 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-4   	     232	   1050779 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPaddedSequential-4   	     205	   1064089 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTightParallel        	     112	   2017225 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel        	     120	   1873675 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel        	     123	   2024428 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel        	     100	   2131141 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel        	     118	   1918159 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel-2      	     117	   2318072 ns/op	     255 B/op	       7 allocs/op
+BenchmarkTightParallel-2      	      87	   2369418 ns/op	     331 B/op	       7 allocs/op
+BenchmarkTightParallel-2      	     100	   2318568 ns/op	     253 B/op	       7 allocs/op
+BenchmarkTightParallel-2      	     117	   2255115 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel-2      	     103	   2228847 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel-4      	     102	   2238327 ns/op	     254 B/op	       7 allocs/op
+BenchmarkTightParallel-4      	     105	   2279056 ns/op	     245 B/op	       7 allocs/op
+BenchmarkTightParallel-4      	      96	   2327770 ns/op	     268 B/op	       7 allocs/op
+BenchmarkTightParallel-4      	     110	   2321839 ns/op	     240 B/op	       7 allocs/op
+BenchmarkTightParallel-4      	     109	   2207330 ns/op	     252 B/op	       7 allocs/op
+BenchmarkPaddedParallel       	     100	   2121097 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel       	     100	   2028050 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel       	     124	   2066720 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel       	     120	   2242978 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel       	     100	   2036843 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-2     	     187	   1401545 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-2     	     168	   1420815 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-2     	     163	   1392001 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-2     	     174	   1412740 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-2     	     172	   1466608 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-4     	     183	   1423058 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-4     	     166	   1445664 ns/op	     325 B/op	       7 allocs/op
+BenchmarkPaddedParallel-4     	     172	   1468249 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-4     	     174	   1335016 ns/op	     304 B/op	       7 allocs/op
+BenchmarkPaddedParallel-4     	     176	   1407077 ns/op	     304 B/op	       7 allocs/op
+PASS
+ok  	example.com/gocourse/ds02	22.151s

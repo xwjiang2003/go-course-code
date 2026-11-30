@@ -1,0 +1,18 @@
+=== RUN   TestExample1_ValueVsPointer
+    verify_test.go:29: ✓ 值传递后 p.X=1，指针传递后 p.X=101
+--- PASS: TestExample1_ValueVsPointer (0.00s)
+=== RUN   TestExample2_ShareThenDetach
+    verify_test.go:59: ✓ 改元素共享(99)、扩容后 len 3/4 且取地址 false；cap 8 练习为 true
+--- PASS: TestExample2_ShareThenDetach (0.00s)
+=== RUN   TestSliceHeader_ThreeWords
+    verify_test.go:69: ✓ 切片头 = 24 字节 = 指针/len/cap 三字段
+--- PASS: TestSliceHeader_ThreeWords (0.00s)
+=== RUN   TestZeroValues
+    verify_test.go:107: ✓ nil slice 可 append；nil map 读返回 0、写 panic；零值 WaitGroup 可用
+--- PASS: TestZeroValues (0.00s)
+=== RUN   TestNilChannelNeverReady
+    verify_test.go:118: ✓ nil channel 既不可读也不可写（select 非就绪）
+--- PASS: TestNilChannelNeverReady (0.00s)
+PASS
+RESULT: ALL PASS —— ds01 讲稿全部代码事实核验通过
+ok  	ds01value	1.680s
