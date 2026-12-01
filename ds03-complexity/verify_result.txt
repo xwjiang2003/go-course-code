@@ -1,0 +1,24 @@
+=== RUN   TestLinearOutput
+    verify_test.go:29: ✓ map 查找版输出正确：0,1,6,28,120…（每 16 次一轮回，和为 120）
+--- PASS: TestLinearOutput (0.00s)
+=== RUN   TestQuadraticOutput
+    verify_test.go:40: ✓ 双层循环输出正确：n²(n-1)/2，n=16 时为 1920
+--- PASS: TestQuadraticOutput (0.00s)
+=== RUN   TestOperationGrowth
+    verify_test.go:74: ✓ 操作数 n 翻倍：O(n) 8→16（×2），O(n²) 64→256（×4）
+--- PASS: TestOperationGrowth (0.00s)
+=== RUN   TestBenchRawCoverage
+    verify_test.go:154: ✓ 12 个 n × 2 组 × 5 轮全部齐全，且都是 0 B/op / 0 allocs/op
+--- PASS: TestBenchRawCoverage (0.00s)
+=== RUN   TestSmallNSwitch
+    verify_test.go:170: ✓ 反转区间落在 n=8..16：n=8 线性 78.6ns / 平方 57.9ns；n=16 线性 152.0ns / 平方 201.5ns
+--- PASS: TestSmallNSwitch (0.00s)
+=== RUN   TestGrowthRatiosFromBench
+    verify_test.go:191: ✓ n=1024→2048：线性 ×2.11（9840→20750ns），平方 ×3.93（647393→2544773ns），大 n 差 123×
+--- PASS: TestGrowthRatiosFromBench (0.00s)
+=== RUN   TestKeepAliveVariants
+    verify_test.go:220: ✓ discarded / sink / runtime.KeepAlive 三种写法语义正确
+--- PASS: TestKeepAliveVariants (0.00s)
+PASS
+RESULT: ALL PASS —— ds03 讲稿全部代码事实核验通过
+ok  	ds03complexity	0.162s
