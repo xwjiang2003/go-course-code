@@ -1,0 +1,15 @@
+# 二进制体积实测（go build -ldflags="-s -w"，Windows amd64 / Go 1.25）
+# 样本源码：cmd/scale1、cmd/scale4、cmd/scale16、cmd/scale32、cmd/anyscale32
+# 生成脚本：_gen_size_samples.py / _gen_anyscale.py
+
+any.exe          1597952   # any 栈，存 int / Pair / string 三种类型
+anyscale32.exe   1604096   # any 栈，存 32 种结构体类型（公平对照）
+scale1.exe       1587200   # 泛型栈，实例化 1 种类型
+scale4.exe       1588736   # 泛型栈，实例化 4 种类型
+scale16.exe      1595392   # 泛型栈，实例化 16 种类型
+scale32.exe      1605120   # 泛型栈，实例化 32 种类型
+
+# 结论
+# 32 种类型公平对照：泛型 1605120 - any 1604096 = +1024 字节（+0.06%）
+# 泛型从 1 种到 32 种类型：+17920 字节，平均每种 +578 字节
+# 1 种类型时泛型反而比 any 小 10752 字节
