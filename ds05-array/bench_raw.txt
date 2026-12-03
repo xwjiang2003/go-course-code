@@ -1,0 +1,41 @@
+goos: windows
+goarch: amd64
+pkg: ds05array
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkSequential-12           	    9519	     22219 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSequential-12           	   10000	     23302 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSequential-12           	   10000	     24154 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSequential-12           	   10000	     23475 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSequential-12           	   10000	     23407 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRandom-12               	    5326	     50069 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRandom-12               	    5118	     47962 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRandom-12               	    6500	     50697 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRandom-12               	    4784	     50667 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRandom-12               	    4862	     55412 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallArrayByValue-12    	178965177	         1.536 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallArrayByValue-12    	187022070	         1.295 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallArrayByValue-12    	174141698	         1.293 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallArrayByValue-12    	193606780	         1.233 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallArrayByValue-12    	188077308	         1.307 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallSlice-12           	188638610	         1.114 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallSlice-12           	218943342	         1.184 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallSlice-12           	176705208	         1.351 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallSlice-12           	208064748	         1.648 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSmallSlice-12           	90936646	         2.651 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBigArrayAssign-12       	    4563	     67076 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBigArrayAssign-12       	    4774	     47209 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBigArrayAssign-12       	    4778	     43131 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBigArrayAssign-12       	    5704	     41894 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBigArrayAssign-12       	    6150	     41944 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSliceAssign-12          	242005743	         0.9252 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSliceAssign-12          	269876396	         0.8860 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSliceAssign-12          	272525046	         0.9544 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSliceAssign-12          	272517619	         0.9075 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSliceAssign-12          	253893026	         0.8850 ns/op	       0 B/op	       0 allocs/op
+BenchmarkReslice-12              	265833720	         0.9074 ns/op	       0 B/op	       0 allocs/op
+BenchmarkReslice-12              	263000727	         0.8933 ns/op	       0 B/op	       0 allocs/op
+BenchmarkReslice-12              	270594800	         0.9182 ns/op	       0 B/op	       0 allocs/op
+BenchmarkReslice-12              	264111534	         0.9865 ns/op	       0 B/op	       0 allocs/op
+BenchmarkReslice-12              	282403441	         0.9132 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	ds05array	13.444s
