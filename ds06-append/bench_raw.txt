@@ -1,0 +1,36 @@
+goos: windows
+goarch: amd64
+pkg: ds06append
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkNoPrealloc1000-12     	   46611	      5771 ns/op	   25208 B/op	      12 allocs/op
+BenchmarkNoPrealloc1000-12     	   49516	      4818 ns/op	   25208 B/op	      12 allocs/op
+BenchmarkNoPrealloc1000-12     	   50722	      4365 ns/op	   25208 B/op	      12 allocs/op
+BenchmarkNoPrealloc1000-12     	   42067	      4879 ns/op	   25208 B/op	      12 allocs/op
+BenchmarkNoPrealloc1000-12     	   57182	      4678 ns/op	   25208 B/op	      12 allocs/op
+BenchmarkPrealloc1000-12       	  790878	       361.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPrealloc1000-12       	  699874	       359.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPrealloc1000-12       	  700430	       363.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPrealloc1000-12       	  629012	       422.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPrealloc1000-12       	  567415	       395.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNoPrealloc10000-12    	    4615	     55171 ns/op	  357626 B/op	      19 allocs/op
+BenchmarkNoPrealloc10000-12    	    4908	     67194 ns/op	  357626 B/op	      19 allocs/op
+BenchmarkNoPrealloc10000-12    	    5151	     47601 ns/op	  357626 B/op	      19 allocs/op
+BenchmarkNoPrealloc10000-12    	    4803	     53709 ns/op	  357627 B/op	      19 allocs/op
+BenchmarkNoPrealloc10000-12    	    5259	     52862 ns/op	  357626 B/op	      19 allocs/op
+BenchmarkPrealloc10000-12      	   17920	     12763 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkPrealloc10000-12      	   19917	     13183 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkPrealloc10000-12      	   14088	     16012 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkPrealloc10000-12      	   14707	     20967 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkPrealloc10000-12      	   12650	     17777 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkAppendBatch-12        	  115138	      2080 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkAppendBatch-12        	  110654	      2330 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkAppendBatch-12        	  147396	      2079 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkAppendBatch-12        	  118639	      2017 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkAppendBatch-12        	  114078	      1949 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkAppendLoop-12         	   43567	      5503 ns/op	   25088 B/op	       8 allocs/op
+BenchmarkAppendLoop-12         	   45031	      5674 ns/op	   25088 B/op	       8 allocs/op
+BenchmarkAppendLoop-12         	   48210	      6077 ns/op	   25088 B/op	       8 allocs/op
+BenchmarkAppendLoop-12         	   55881	      4996 ns/op	   25088 B/op	       8 allocs/op
+BenchmarkAppendLoop-12         	   64047	      5807 ns/op	   25088 B/op	       8 allocs/op
+PASS
+ok  	ds06append	12.117s

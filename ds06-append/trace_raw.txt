@@ -1,0 +1,35 @@
+=== []int cap sequence (0 -> 1300 appends) ===
+0,4,8,16,32,64,128,256,512,848,1280,1792
+=== []byte cap sequence (0 -> 1300 appends) ===
+0,32,64,128,256,512,896,1408
+=== []Pair(16B) cap sequence (0 -> 1300 appends) ===
+0,2,4,8,16,32,64,128,256,512,848,1280,1792
+=== batch append: initCap=8, append 1000 at once ===
+newCap = 1024
+=== nextslicecap model: oldCap -> newcap (newLen=oldCap+1) ===
+1 -> 2
+2 -> 4
+4 -> 8
+8 -> 16
+16 -> 32
+128 -> 256
+255 -> 510
+256 -> 512
+257 -> 513
+320 -> 592
+448 -> 752
+512 -> 832
+1024 -> 1472
+=== address changes with cap growth ===
+cap=0     addr=c000039d98
+cap=4     addr=c000039d08
+cap=8     addr=c00001c780
+cap=16    addr=c000010600
+cap=32    addr=c000006a00
+cap=64    addr=c00002c800
+cap=128   addr=c00008c800
+cap=256   addr=c00008f000
+cap=512   addr=c0000e4000
+cap=848   addr=c000093a80
+cap=1280  addr=c00009e800
+cap=1792  addr=c0000a9800
