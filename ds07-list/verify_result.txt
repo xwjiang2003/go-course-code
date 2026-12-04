@@ -1,0 +1,21 @@
+=== RUN   TestAddressFacts
+    verify_test.go:101: 地址密度：slice 1 条 line / list 7 条 line / churn 后 9 条 line
+--- PASS: TestAddressFacts (0.00s)
+=== RUN   TestBenchFacts
+    verify_test.go:115: 追加 list/slice                78.99× (讲稿 79.00×)
+    verify_test.go:116: 追加 分配次数                      1793.00× (讲稿 1793.00×)
+    verify_test.go:120: 头插 slice/list                1.13× (讲稿 1.13×)
+    verify_test.go:128: 遍历 list/slice                5.31× (讲稿 5.30×)
+    verify_test.go:132: 小元素删除 list/slice             1.11× (讲稿 1.11×)
+    verify_test.go:140: 大元素删除 slice/list             25.50× (讲稿 25.50×)
+    verify_test.go:148: any 断言/直接取值                  2.03× (讲稿 2.03×)
+    verify_test.go:152: 小规模追加 list/slice             52.28× (讲稿 52.00×)
+    verify_test.go:154: 讲稿全部 benchmark 数字核验通过
+--- PASS: TestBenchFacts (0.00s)
+=== RUN   TestGoVersionFact
+    verify_test.go:166: Go 版本标注 1.25 OK
+--- PASS: TestGoVersionFact (0.00s)
+PASS
+RESULT: ALL PASS
+ok  	ds07list	1.627s
+?   	ds07list/cmd/trace	[no test files]

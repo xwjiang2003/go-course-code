@@ -1,0 +1,26 @@
+goos: windows
+goarch: amd64
+pkg: ds07list
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkRemoveKnownSliceBig-12    	  359437	       728.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemoveKnownSliceBig-12    	  376500	       707.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemoveKnownSliceBig-12    	  368041	       722.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemoveKnownSliceBig-12    	  369992	       704.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemoveKnownSliceBig-12    	  334303	       700.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemoveKnownListBig-12     	 8814811	        27.75 ns/op	      48 B/op	       1 allocs/op
+BenchmarkRemoveKnownListBig-12     	 8647744	        27.11 ns/op	      48 B/op	       1 allocs/op
+BenchmarkRemoveKnownListBig-12     	 7726357	        31.48 ns/op	      48 B/op	       1 allocs/op
+BenchmarkRemoveKnownListBig-12     	 8819799	        27.76 ns/op	      48 B/op	       1 allocs/op
+BenchmarkRemoveKnownListBig-12     	 8574980	        30.27 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAppendSliceSmall-12       	57449252	         3.800 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendSliceSmall-12       	67624682	         3.962 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendSliceSmall-12       	61997274	         3.840 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendSliceSmall-12       	56080006	         3.998 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendSliceSmall-12       	71102683	         3.948 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendListSmall-12        	 1163234	       214.1 ns/op	     432 B/op	       9 allocs/op
+BenchmarkAppendListSmall-12        	 1000000	       215.9 ns/op	     432 B/op	       9 allocs/op
+BenchmarkAppendListSmall-12        	 1000000	       206.4 ns/op	     432 B/op	       9 allocs/op
+BenchmarkAppendListSmall-12        	 1000000	       200.1 ns/op	     432 B/op	       9 allocs/op
+BenchmarkAppendListSmall-12        	 1216525	       203.8 ns/op	     432 B/op	       9 allocs/op
+PASS
+ok  	ds07list	7.312s
