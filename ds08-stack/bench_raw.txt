@@ -1,0 +1,52 @@
+goos: windows
+goarch: amd64
+pkg: ds08stack
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkPushPopArray-12      	   22939	      9020 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPushPopArray-12      	   29154	      8422 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPushPopArray-12      	   24072	      9031 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPushPopArray-12      	   24733	      8964 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPushPopArray-12      	   26874	      8108 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPushPopLinked-12     	    2338	    103978 ns/op	   65538 B/op	    4096 allocs/op
+BenchmarkPushPopLinked-12     	    2610	    100378 ns/op	   65536 B/op	    4096 allocs/op
+BenchmarkPushPopLinked-12     	    3063	     97014 ns/op	   65536 B/op	    4096 allocs/op
+BenchmarkPushPopLinked-12     	    3163	    111062 ns/op	   65536 B/op	    4096 allocs/op
+BenchmarkPushPopLinked-12     	    1866	    119211 ns/op	   65536 B/op	    4096 allocs/op
+BenchmarkValueNoEscape-12     	516560054	         0.4181 ns/op	       0 B/op	       0 allocs/op
+BenchmarkValueNoEscape-12     	729840438	         0.4350 ns/op	       0 B/op	       0 allocs/op
+BenchmarkValueNoEscape-12     	463958181	         0.4585 ns/op	       0 B/op	       0 allocs/op
+BenchmarkValueNoEscape-12     	694514779	         0.4339 ns/op	       0 B/op	       0 allocs/op
+BenchmarkValueNoEscape-12     	642673521	         0.4244 ns/op	       0 B/op	       0 allocs/op
+BenchmarkValueEscapes-12      	18601621	        11.79 ns/op	       8 B/op	       1 allocs/op
+BenchmarkValueEscapes-12      	23015400	        11.51 ns/op	       8 B/op	       1 allocs/op
+BenchmarkValueEscapes-12      	22977061	        11.80 ns/op	       8 B/op	       1 allocs/op
+BenchmarkValueEscapes-12      	23717289	        11.21 ns/op	       8 B/op	       1 allocs/op
+BenchmarkValueEscapes-12      	22923730	        13.52 ns/op	       8 B/op	       1 allocs/op
+BenchmarkStructNoEscape-12    	581870373	         0.3951 ns/op	       0 B/op	       0 allocs/op
+BenchmarkStructNoEscape-12    	740557886	         0.3448 ns/op	       0 B/op	       0 allocs/op
+BenchmarkStructNoEscape-12    	622382427	         0.3776 ns/op	       0 B/op	       0 allocs/op
+BenchmarkStructNoEscape-12    	683106769	         0.3471 ns/op	       0 B/op	       0 allocs/op
+BenchmarkStructNoEscape-12    	708549834	         0.4223 ns/op	       0 B/op	       0 allocs/op
+BenchmarkStructEscapes-12     	16257298	        19.97 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStructEscapes-12     	12499034	        18.91 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStructEscapes-12     	13972334	        20.31 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStructEscapes-12     	11582284	        19.38 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStructEscapes-12     	12446905	        19.38 ns/op	      16 B/op	       1 allocs/op
+BenchmarkRecurse8-12          	15661502	        13.94 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse8-12          	18172180	        14.58 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse8-12          	16389987	        18.06 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse8-12          	14528724	        14.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse8-12          	16557547	        14.54 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse64-12         	 1774656	       129.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse64-12         	 1966222	       124.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse64-12         	 1850685	       124.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse64-12         	 1642280	       134.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse64-12         	 1713543	       119.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse256-12        	  306316	       753.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse256-12        	  618428	       712.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse256-12        	  356090	       822.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse256-12        	  290605	       770.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRecurse256-12        	  484299	       833.9 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	ds08stack	16.822s
+?   	ds08stack/cmd/trace	[no test files]

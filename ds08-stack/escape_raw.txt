@@ -1,0 +1,143 @@
+# ds08stack
+./escape.go:7:6: can inline NoEscapeValue with cost 11 as: func(int) int { x := n * 2; return x + 1 }
+./escape.go:13:6: can inline EscapeReturnPtr with cost 8 as: func() *int { x := 42; return &x }
+./escape.go:19:6: can inline NoEscapeArray with cost 13 as: func() int { a = <nil>; a[0] = 7; return a[0] }
+./escape.go:26:6: can inline EscapeClosure with cost 22 as: func() func() int { n := 0; return func literal }
+./escape.go:28:9: can inline EscapeClosure.func1 with cost 5 as: func() int { n++; return n }
+./escape.go:35:6: can inline EscapeIface with cost 3 as: func(int) any { return v }
+./escape.go:40:6: can inline EscapeSlice with cost 13 as: func() []int { s := make([]int, 4); s[0] = 9; return s }
+./escape.go:53:6: can inline NoEscapeStructOnly with cost 14 as: func(int) int { s = <nil>; s.A = n; return s.B + s.A }
+./escape.go:60:6: can inline EscapeStructPtr with cost 10 as: func(int) *Sample { s := &Sample{...}; return s }
+./escape.go:14:2: x escapes to heap in EscapeReturnPtr:
+./escape.go:14:2:   flow: ~r0 ← &x:
+./escape.go:14:2:     from &x (address-of) at ./escape.go:15:9
+./escape.go:14:2:     from return &x (return) at ./escape.go:15:2
+./escape.go:14:2: moved to heap: x
+./escape.go:27:2: EscapeClosure capturing by ref: n (addr=false assign=true width=8)
+./escape.go:28:9: func literal escapes to heap in EscapeClosure:
+./escape.go:28:9:   flow: ~r0 ← &{storage for func literal}:
+./escape.go:28:9:     from func literal (spill) at ./escape.go:28:9
+./escape.go:28:9:     from return func literal (return) at ./escape.go:28:2
+./escape.go:27:2: n escapes to heap in EscapeClosure:
+./escape.go:27:2:   flow: {storage for func literal} ← &n:
+./escape.go:27:2:     from n (captured by a closure) at ./escape.go:29:3
+./escape.go:27:2:     from n (reference) at ./escape.go:29:3
+./escape.go:27:2: moved to heap: n
+./escape.go:28:9: func literal escapes to heap
+./escape.go:36:9: v escapes to heap in EscapeIface:
+./escape.go:36:9:   flow: ~r0 ← &{storage for v}:
+./escape.go:36:9:     from v (spill) at ./escape.go:36:9
+./escape.go:36:9:     from return v (return) at ./escape.go:36:2
+./escape.go:36:9: v escapes to heap
+./escape.go:41:11: make([]int, 4) escapes to heap in EscapeSlice:
+./escape.go:41:11:   flow: s ← &{storage for make([]int, 4)}:
+./escape.go:41:11:     from make([]int, 4) (spill) at ./escape.go:41:11
+./escape.go:41:11:     from s := make([]int, 4) (assign) at ./escape.go:41:4
+./escape.go:41:11:   flow: ~r0 ← s:
+./escape.go:41:11:     from return s (return) at ./escape.go:43:2
+./escape.go:41:11: make([]int, 4) escapes to heap
+./escape.go:61:7: &Sample{...} escapes to heap in EscapeStructPtr:
+./escape.go:61:7:   flow: s ← &{storage for &Sample{...}}:
+./escape.go:61:7:     from &Sample{...} (spill) at ./escape.go:61:7
+./escape.go:61:7:     from s := &Sample{...} (assign) at ./escape.go:61:4
+./escape.go:61:7:   flow: ~r0 ← s:
+./escape.go:61:7:     from return s (return) at ./escape.go:62:2
+./escape.go:61:7: &Sample{...} escapes to heap
+# ds08stack/cmd/trace
+cmd\trace/main.go:13:6: cannot inline recurse: function too complex: cost 147 exceeds budget 80
+cmd\trace/main.go:22:6: cannot inline main: function too complex: cost 523 exceeds budget 80
+cmd\trace/main.go:23:13: inlining call to fmt.Println
+cmd\trace/main.go:26:13: inlining call to fmt.Printf
+cmd\trace/main.go:28:13: inlining call to fmt.Println
+cmd\trace/main.go:29:32: inlining call to ds08stack.EscapeReturnPtr
+cmd\trace/main.go:30:31: inlining call to ds08stack.EscapeClosure
+cmd\trace/main.go:31:28: inlining call to ds08stack.EscapeSlice
+./escape.go:28:9: can inline main.EscapeClosure.func1 with cost 5 as: func() int { ds08stack.n++; return ds08stack.n }
+cmd\trace/main.go:32:20: inlining call to main.EscapeClosure.func1
+cmd\trace/main.go:32:13: inlining call to fmt.Println
+cmd\trace/main.go:13:21: parameter buf leaks to {heap} for recurse with derefs=0:
+cmd\trace/main.go:13:21:   flow: {heap} ← buf:
+cmd\trace/main.go:13:21:     from runtime.Stack(buf, false) (call parameter) at cmd\trace/main.go:15:23
+cmd\trace/main.go:13:21: leaking param: buf
+cmd\trace/main.go:30:31: main capturing by ref: ds08stack.n (addr=false assign=true width=8)
+cmd\trace/main.go:24:13: make([]byte, 1048576) escapes to heap in main:
+cmd\trace/main.go:24:13:   flow: {heap} ← &{storage for make([]byte, 1048576)}:
+cmd\trace/main.go:24:13:     from make([]byte, 1048576) (too large for stack) at cmd\trace/main.go:24:13
+cmd\trace/main.go:23:14: "depth,traceBytes" escapes to heap in main:
+cmd\trace/main.go:23:14:   flow: {storage for ... argument} ← &{storage for "depth,traceBytes"}:
+cmd\trace/main.go:23:14:     from "depth,traceBytes" (spill) at cmd\trace/main.go:23:14
+cmd\trace/main.go:23:14:     from ... argument (slice-literal-element) at cmd\trace/main.go:23:13
+cmd\trace/main.go:23:14:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:23:14:     from ... argument (spill) at cmd\trace/main.go:23:13
+cmd\trace/main.go:23:14:     from fmt.a := ... argument (assign-pair) at cmd\trace/main.go:23:13
+cmd\trace/main.go:23:14:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:23:14:     from fmt.Fprintln(os.Stdout, fmt.a...) (call parameter) at cmd\trace/main.go:23:13
+cmd\trace/main.go:26:25: d escapes to heap in main:
+cmd\trace/main.go:26:25:   flow: {storage for ... argument} ← &{storage for d}:
+cmd\trace/main.go:26:25:     from d (spill) at cmd\trace/main.go:26:25
+cmd\trace/main.go:26:25:     from ... argument (slice-literal-element) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:25:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:26:25:     from ... argument (spill) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:25:     from fmt.format, fmt.a := "%d,%d\n", ... argument (assign-pair) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:25:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:26:25:     from fmt.Fprintf(os.Stdout, fmt.format, fmt.a...) (call parameter) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:35: recurse(d, buf) escapes to heap in main:
+cmd\trace/main.go:26:35:   flow: {storage for ... argument} ← &{storage for recurse(d, buf)}:
+cmd\trace/main.go:26:35:     from recurse(d, buf) (spill) at cmd\trace/main.go:26:35
+cmd\trace/main.go:26:35:     from ... argument (slice-literal-element) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:35:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:26:35:     from ... argument (spill) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:35:     from fmt.format, fmt.a := "%d,%d\n", ... argument (assign-pair) at cmd\trace/main.go:26:13
+cmd\trace/main.go:26:35:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:26:35:     from fmt.Fprintf(os.Stdout, fmt.format, fmt.a...) (call parameter) at cmd\trace/main.go:26:13
+cmd\trace/main.go:28:14: "-- escape samples --" escapes to heap in main:
+cmd\trace/main.go:28:14:   flow: {storage for ... argument} ← &{storage for "-- escape samples --"}:
+cmd\trace/main.go:28:14:     from "-- escape samples --" (spill) at cmd\trace/main.go:28:14
+cmd\trace/main.go:28:14:     from ... argument (slice-literal-element) at cmd\trace/main.go:28:13
+cmd\trace/main.go:28:14:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:28:14:     from ... argument (spill) at cmd\trace/main.go:28:13
+cmd\trace/main.go:28:14:     from fmt.a := ... argument (assign-pair) at cmd\trace/main.go:28:13
+cmd\trace/main.go:28:14:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:28:14:     from fmt.Fprintln(os.Stdout, fmt.a...) (call parameter) at cmd\trace/main.go:28:13
+cmd\trace/main.go:32:14: *p escapes to heap in main:
+cmd\trace/main.go:32:14:   flow: {storage for ... argument} ← &{storage for *p}:
+cmd\trace/main.go:32:14:     from *p (spill) at cmd\trace/main.go:32:14
+cmd\trace/main.go:32:14:     from ... argument (slice-literal-element) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:14:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:32:14:     from ... argument (spill) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:14:     from fmt.a := ... argument (assign-pair) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:14:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:32:14:     from fmt.Fprintln(os.Stdout, fmt.a...) (call parameter) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:20: ~r0 escapes to heap in main:
+cmd\trace/main.go:32:20:   flow: {storage for ... argument} ← &{storage for ~r0}:
+cmd\trace/main.go:32:20:     from ~r0 (spill) at cmd\trace/main.go:32:20
+cmd\trace/main.go:32:20:     from ... argument (slice-literal-element) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:20:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:32:20:     from ... argument (spill) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:20:     from fmt.a := ... argument (assign-pair) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:20:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:32:20:     from fmt.Fprintln(os.Stdout, fmt.a...) (call parameter) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:25: s[0] escapes to heap in main:
+cmd\trace/main.go:32:25:   flow: {storage for ... argument} ← &{storage for s[0]}:
+cmd\trace/main.go:32:25:     from s[0] (spill) at cmd\trace/main.go:32:25
+cmd\trace/main.go:32:25:     from ... argument (slice-literal-element) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:25:   flow: fmt.a ← &{storage for ... argument}:
+cmd\trace/main.go:32:25:     from ... argument (spill) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:25:     from fmt.a := ... argument (assign-pair) at cmd\trace/main.go:32:13
+cmd\trace/main.go:32:25:   flow: {heap} ← *fmt.a:
+cmd\trace/main.go:32:25:     from fmt.Fprintln(os.Stdout, fmt.a...) (call parameter) at cmd\trace/main.go:32:13
+cmd\trace/main.go:23:13: ... argument does not escape
+cmd\trace/main.go:23:14: "depth,traceBytes" escapes to heap
+cmd\trace/main.go:24:13: make([]byte, 1048576) escapes to heap
+cmd\trace/main.go:25:25: []int{...} does not escape
+cmd\trace/main.go:26:13: ... argument does not escape
+cmd\trace/main.go:26:25: d escapes to heap
+cmd\trace/main.go:26:35: recurse(d, buf) escapes to heap
+cmd\trace/main.go:28:13: ... argument does not escape
+cmd\trace/main.go:28:14: "-- escape samples --" escapes to heap
+cmd\trace/main.go:30:31: func literal does not escape
+cmd\trace/main.go:31:28: make([]int, 4) does not escape
+cmd\trace/main.go:32:13: ... argument does not escape
+cmd\trace/main.go:32:14: *p escapes to heap
+cmd\trace/main.go:32:20: ~r0 escapes to heap
+cmd\trace/main.go:32:25: s[0] escapes to heap

@@ -1,0 +1,19 @@
+=== RUN   TestArrayBeatsLinked
+数组栈 8964ns/0 allocs vs 链式栈 103978ns/4096 allocs → 快 11.6 倍
+--- PASS: TestArrayBeatsLinked (0.00s)
+=== RUN   TestEscapeCost
+留栈 0.43ns/0 allocs → 逃逸 11.79ns/1 alloc（27 倍）；结构体 51 倍
+--- PASS: TestEscapeCost (0.00s)
+=== RUN   TestRecurseGrowth
+递归 8/64/256 层：14.5 / 124.6 / 770.3 ns，均 0 分配
+--- PASS: TestRecurseGrowth (0.00s)
+=== RUN   TestEscapeOutput
+逃逸输出：2 处 moved to heap，26 处 escapes to heap，5 类样本齐全
+--- PASS: TestEscapeOutput (0.00s)
+=== RUN   TestTraceGrowth
+递归深度 1→128，traceback 文本 468→15324 字节（帧数间接度量，非栈大小）
+--- PASS: TestTraceGrowth (0.00s)
+PASS
+RESULT: ALL PASS
+ok  	ds08stack	1.821s
+?   	ds08stack/cmd/trace	[no test files]
