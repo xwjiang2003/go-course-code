@@ -1,0 +1,9 @@
+=== RUN   TestTraceRingReuse
+--- PASS: TestTraceRingReuse (0.00s)
+=== RUN   TestBenchNumbers
+    verify_test.go:107: MEDIANS popNaive=1.86ns popRing=14.35ns K8=1.06x K1024=1.66x Big=25.57x head=5.70x
+--- PASS: TestBenchNumbers (0.00s)
+PASS
+RESULT: ALL PASS
+ok  	ds09queue	2.181s
+?   	ds09queue/cmd/trace	[no test files]

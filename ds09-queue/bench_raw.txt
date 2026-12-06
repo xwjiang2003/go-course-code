@@ -1,0 +1,67 @@
+goos: windows
+goarch: amd64
+pkg: ds09queue
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkNaiveSteady8-12        	26348146	         7.975 ns/op	      16 B/op	       0 allocs/op
+BenchmarkNaiveSteady8-12        	26612222	         8.253 ns/op	      16 B/op	       0 allocs/op
+BenchmarkNaiveSteady8-12        	28587390	        12.02 ns/op	      16 B/op	       0 allocs/op
+BenchmarkNaiveSteady8-12        	10947656	        24.42 ns/op	      16 B/op	       0 allocs/op
+BenchmarkNaiveSteady8-12        	11503228	        29.54 ns/op	      16 B/op	       0 allocs/op
+BenchmarkRingSteady8-12         	18415358	        11.73 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady8-12         	22285156	        12.64 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady8-12         	20005000	        11.34 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady8-12         	26107104	        11.39 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady8-12         	23781568	        10.27 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaiveSteady64-12       	16401523	        13.70 ns/op	      15 B/op	       0 allocs/op
+BenchmarkNaiveSteady64-12       	22311674	        14.66 ns/op	      15 B/op	       0 allocs/op
+BenchmarkNaiveSteady64-12       	15574302	        14.36 ns/op	      15 B/op	       0 allocs/op
+BenchmarkNaiveSteady64-12       	18132913	        14.60 ns/op	      15 B/op	       0 allocs/op
+BenchmarkNaiveSteady64-12       	13818888	        14.69 ns/op	      15 B/op	       0 allocs/op
+BenchmarkRingSteady64-12        	21016312	        10.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady64-12        	18378832	        11.90 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady64-12        	20701790	        12.32 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady64-12        	22102296	        11.75 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady64-12        	23615538	        11.80 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaiveSteady1024-12     	17610025	        16.08 ns/op	      23 B/op	       0 allocs/op
+BenchmarkNaiveSteady1024-12     	15163192	        19.74 ns/op	      23 B/op	       0 allocs/op
+BenchmarkNaiveSteady1024-12     	17811157	        25.54 ns/op	      23 B/op	       0 allocs/op
+BenchmarkNaiveSteady1024-12     	17535655	        18.73 ns/op	      23 B/op	       0 allocs/op
+BenchmarkNaiveSteady1024-12     	18289336	        14.47 ns/op	      23 B/op	       0 allocs/op
+BenchmarkRingSteady1024-12      	21112821	        10.90 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady1024-12      	19612809	        10.76 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady1024-12      	20623872	        12.53 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady1024-12      	23978419	        12.95 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteady1024-12      	23729482	        11.29 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaivePopOnly-12        	122829813	         2.319 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaivePopOnly-12        	137991226	         1.857 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaivePopOnly-12        	126848754	         1.724 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaivePopOnly-12        	135139090	         1.755 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaivePopOnly-12        	94614837	         2.311 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingPopOnly-12         	24209410	        23.25 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingPopOnly-12         	15710918	        14.35 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingPopOnly-12         	20400716	        10.54 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingPopOnly-12         	22950913	        11.60 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingPopOnly-12         	18355500	        16.66 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSlicePushFront-12      	 1510438	       145.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSlicePushFront-12      	 1226962	       182.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSlicePushFront-12      	 1506650	       174.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSlicePushFront-12      	 1321785	       174.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSlicePushFront-12      	 1596858	       159.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkDequePushFront-12      	 7802745	        29.21 ns/op	       0 B/op	       0 allocs/op
+BenchmarkDequePushFront-12      	 7170793	        30.60 ns/op	       0 B/op	       0 allocs/op
+BenchmarkDequePushFront-12      	 9858772	        27.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkDequePushFront-12      	12009307	        35.79 ns/op	       0 B/op	       0 allocs/op
+BenchmarkDequePushFront-12      	 6042194	        34.67 ns/op	       0 B/op	       0 allocs/op
+BenchmarkNaiveSteadyBig64-12    	 1638156	       210.1 ns/op	     252 B/op	       0 allocs/op
+BenchmarkNaiveSteadyBig64-12    	 1000000	       350.6 ns/op	     252 B/op	       0 allocs/op
+BenchmarkNaiveSteadyBig64-12    	 1000000	       249.8 ns/op	     252 B/op	       0 allocs/op
+BenchmarkNaiveSteadyBig64-12    	 1000000	       219.0 ns/op	     252 B/op	       0 allocs/op
+BenchmarkNaiveSteadyBig64-12    	 1000000	       321.7 ns/op	     252 B/op	       0 allocs/op
+BenchmarkRingSteadyBig64-12     	23127180	         9.510 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteadyBig64-12     	26607538	        10.10 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteadyBig64-12     	28184230	         9.575 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteadyBig64-12     	24562982	         9.909 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRingSteadyBig64-12     	23265733	         9.771 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	ds09queue	30.376s
+?   	ds09queue/cmd/trace	[no test files]

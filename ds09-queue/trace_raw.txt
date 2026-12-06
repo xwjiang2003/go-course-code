@@ -1,0 +1,14 @@
+=== naive: q=q[1:] 出队 + append 入队 ===
+start: len=8 cap=16
+step=8   REALLOC cap 8->14 reallocs=1
+step=15  REALLOC cap 8->14 reallocs=2
+step=22  REALLOC cap 8->14 reallocs=3
+ops=24 slide=21 realloc=3 end_cap=13
+=== ring: head/tail 取模 ===
+ops=24 buf_addr_changes=0 cap=8 base=0xc00001a910
+=== ring 满/空边界 ===
+empty_ok=true
+push3=true full_rejected=true len=3
+pop=1 len=2
+=== deque: 两端进出 ===
+front=0 back=3 overflow_rejected=true len=2
