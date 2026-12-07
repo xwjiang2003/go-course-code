@@ -1,0 +1,22 @@
+=== RUN   TestTraceGrow
+--- PASS: TestTraceGrow (0.00s)
+=== RUN   TestTraceBucket
+--- PASS: TestTraceBucket (0.00s)
+=== RUN   TestTraceSplit
+--- PASS: TestTraceSplit (0.00s)
+=== RUN   TestTraceOverflow
+--- PASS: TestTraceOverflow (0.00s)
+=== RUN   TestTraceIter
+--- PASS: TestTraceIter (0.00s)
+=== RUN   TestBenchPrealloc
+    verify_test.go:111: BenchmarkMapGrow/NoHint_1024 median = 57788.00 ns/op
+    verify_test.go:111: BenchmarkMapGrow/Hint_1024 median = 25633.00 ns/op
+--- PASS: TestBenchPrealloc (0.00s)
+=== RUN   TestHmapLive
+--- PASS: TestHmapLive (0.00s)
+=== RUN   TestResultAllPass
+    verify_test.go:145: RESULT: ALL PASS
+--- PASS: TestResultAllPass (0.00s)
+PASS
+ok  	ds11map	1.847s
+?   	ds11map/cmd/trace	[no test files]

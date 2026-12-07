@@ -1,0 +1,25 @@
+goos: windows
+goarch: amd64
+pkg: ds11map
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkMapGrow/NoHint_16-12         	 1737028	       660.5 ns/op	     922 B/op	       3 allocs/op
+BenchmarkMapGrow/NoHint_16-12         	 1837272	       631.1 ns/op	     922 B/op	       3 allocs/op
+BenchmarkMapGrow/NoHint_16-12         	 1869423	       629.1 ns/op	     922 B/op	       3 allocs/op
+BenchmarkMapGrow/Hint_16-12           	 3153400	       366.8 ns/op	     582 B/op	       1 allocs/op
+BenchmarkMapGrow/Hint_16-12           	 3235501	       362.0 ns/op	     581 B/op	       1 allocs/op
+BenchmarkMapGrow/Hint_16-12           	 3356361	       371.9 ns/op	     581 B/op	       1 allocs/op
+BenchmarkMapGrow/NoHint_128-12        	  165798	      7413 ns/op	   10826 B/op	      19 allocs/op
+BenchmarkMapGrow/NoHint_128-12        	  167649	      7536 ns/op	   10828 B/op	      19 allocs/op
+BenchmarkMapGrow/NoHint_128-12        	  162786	      7370 ns/op	   10827 B/op	      19 allocs/op
+BenchmarkMapGrow/Hint_128-12          	  383281	      3172 ns/op	    5418 B/op	       3 allocs/op
+BenchmarkMapGrow/Hint_128-12          	  379125	      3186 ns/op	    5418 B/op	       3 allocs/op
+BenchmarkMapGrow/Hint_128-12          	  391417	      3146 ns/op	    5418 B/op	       3 allocs/op
+BenchmarkMapGrow/NoHint_1024-12       	   21217	     57788 ns/op	   86566 B/op	      64 allocs/op
+BenchmarkMapGrow/NoHint_1024-12       	   18459	     57543 ns/op	   86563 B/op	      64 allocs/op
+BenchmarkMapGrow/NoHint_1024-12       	   20138	     61900 ns/op	   86563 B/op	      64 allocs/op
+BenchmarkMapGrow/Hint_1024-12         	   45878	     26301 ns/op	   41113 B/op	       6 allocs/op
+BenchmarkMapGrow/Hint_1024-12         	   44292	     25633 ns/op	   41113 B/op	       6 allocs/op
+BenchmarkMapGrow/Hint_1024-12         	   47515	     25326 ns/op	   41113 B/op	       6 allocs/op
+PASS
+ok  	ds11map	30.234s
+?   	ds11map/cmd/trace	[no test files]
