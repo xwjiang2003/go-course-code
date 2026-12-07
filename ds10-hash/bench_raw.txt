@@ -1,0 +1,31 @@
+goos: windows
+goarch: amd64
+pkg: ds10hash
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkChainGetHit50-12    	132365636	        16.75 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit50-12    	64950880	        19.45 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit50-12    	62242923	        19.13 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit50-12     	42601836	        25.96 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit50-12     	45855957	        27.18 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit50-12     	51079696	        25.83 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit75-12    	69598705	        21.53 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit75-12    	52139690	        22.44 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit75-12    	58938728	        25.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit75-12     	18120153	        68.32 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit75-12     	19354651	        66.33 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit75-12     	20037770	        58.20 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit90-12    	50150241	        24.96 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit90-12    	48504249	        25.90 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChainGetHit90-12    	39545229	        29.10 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit90-12     	 6705007	       179.2 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit90-12     	 7030539	       189.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOpenGetHit90-12     	 6582852	       175.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGoodHashGet-12      	85122079	        13.94 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGoodHashGet-12      	97970379	        13.73 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGoodHashGet-12      	80207469	        14.72 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBadHashGet-12       	73586223	        19.23 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBadHashGet-12       	63837936	        18.80 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBadHashGet-12       	57290174	        18.82 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	ds10hash	36.939s
+?   	ds10hash/cmd/trace	[no test files]

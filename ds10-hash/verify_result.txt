@@ -1,0 +1,18 @@
+=== RUN   TestLandingCollision
+--- PASS: TestLandingCollision (0.00s)
+=== RUN   TestBirthday
+--- PASS: TestBirthday (0.00s)
+=== RUN   TestBadHashDegenerate
+--- PASS: TestBadHashDegenerate (0.00s)
+=== RUN   TestProbingCost
+--- PASS: TestProbingCost (0.00s)
+=== RUN   TestBenchLoadFactorReversal
+--- PASS: TestBenchLoadFactorReversal (0.00s)
+=== RUN   TestBadHashBench
+--- PASS: TestBadHashBench (0.00s)
+=== RUN   TestOpenAddrProbeStopsAtEmpty
+--- PASS: TestOpenAddrProbeStopsAtEmpty (0.00s)
+PASS
+RESULT: ALL PASS
+ok  	ds10hash	1.917s
+?   	ds10hash/cmd/trace	[no test files]

@@ -1,0 +1,32 @@
+== landing ==
+key=go    hash=4220774b bucket= 7 collide=false
+key=map   hash=dfa2efb1 bucket= 9 collide=false
+key=key   hash=6815c86c bucket= 4 collide=false
+  ↳ val 撞进 bucket 4，已 occupant=key
+key=val   hash=9425f77c bucket= 4 collide=true
+key=cap   hash=027455bb bucket= 3 collide=false
+  ↳ len 撞进 bucket 4，已 occupant=key
+key=len   hash=366adb0c bucket= 4 collide=true
+  ↳ ptr 撞进 bucket 9，已 occupant=map
+key=ptr   hash=55764c09 bucket= 9 collide=true
+key=buf   hash=72d58be2 bucket= 2 collide=false
+key=hash  hash=cec577d1 bucket= 5 collide=false
+key=slot  hash=70954771 bucket= 1 collide=false
+  ↳ load 撞进 bucket 1，已 occupant=slot
+key=load  hash=e60759e9 bucket= 1 collide=true
+key=seed  hash=5045bcac bucket= 8 collide=false
+== birthday ==
+keys= 2 buckets=12 collisions=0
+keys= 4 buckets=12 collisions=0
+keys= 8 buckets=12 collisions=0
+keys=12 buckets=12 collisions=4
+keys=16 buckets=12 collisions=6
+keys=20 buckets=12 collisions=8
+keys=24 buckets=12 collisions=12
+== badhash ==
+hash=fnv1a              occupied_buckets= 8/12 max_chain=3
+hash=badHash(长度)        occupied_buckets= 3/12 max_chain=7
+== probing ==
+load=0.50 keys=16 chain_avg_cmp=1.125 open_avg_probe=1.125
+load=0.75 keys=24 chain_avg_cmp=1.417 open_avg_probe=1.833
+load=1.00 keys=32 chain_avg_cmp=1.500 open_avg_probe=3.500
