@@ -1,0 +1,16 @@
+=== RUN   TestConcurrentFixed
+--- PASS: TestConcurrentFixed (0.00s)
+=== RUN   TestFatalErrorUnrecoverable
+--- PASS: TestFatalErrorUnrecoverable (0.00s)
+=== RUN   TestFourFixSchemes
+--- PASS: TestFourFixSchemes (0.00s)
+=== RUN   TestBenchNumbers
+    verify_test.go:93: 读多写少 RWMutex 334.20ns vs Mutex 285.10ns = 1.17×
+--- PASS: TestBenchNumbers (0.00s)
+=== RUN   TestResultAllPass
+    verify_test.go:117: RESULT: ALL PASS
+--- PASS: TestResultAllPass (0.00s)
+PASS
+ok  	ds12-panic	1.558s
+?   	ds12-panic/cmd/crash	[no test files]
+?   	ds12-panic/cmd/trace	[no test files]

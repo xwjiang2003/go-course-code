@@ -1,0 +1,17 @@
+=== 并发 map 崩溃实证（fatal error 不可 recover）===
+
+--- mode=write exit=2 ---
+fatal error: concurrent map writes
+goroutine 7 [running]:
+
+--- mode=readwrite exit=2 ---
+fatal error: concurrent map read and map write
+goroutine 8 [running]:
+
+=== 修复方案：并发写 8 goroutine × 500 次，全部不崩 ===
+mutex / rw / sync.Map / shard 四种方案详见 fixed.go 与 TestConcurrentFixed
+
+=== 说明 ===
+fatal error 走 runtime.fatal，直接打印堆栈并 exit(2)，不经过 panic/recover。
+顶层 recover 一次都没能拦截，子进程直接以 exit 2 结束——这就是救不回来的硬证据。
+注：本机 CGO_ENABLED=0 且无 gcc，-race 无法构建，本集不以 race 报告为证据。

@@ -1,0 +1,32 @@
+goos: windows
+goarch: amd64
+pkg: ds12-panic
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkMutexMap_ReadHeavy-12     	 6530193	       334.2 ns/op	      15 B/op	       1 allocs/op
+BenchmarkMutexMap_ReadHeavy-12     	 3449479	       300.3 ns/op	      15 B/op	       1 allocs/op
+BenchmarkMutexMap_ReadHeavy-12     	 3647823	       356.3 ns/op	      15 B/op	       1 allocs/op
+BenchmarkMutexMap_WriteHeavy-12    	 3333561	       300.2 ns/op	      15 B/op	       1 allocs/op
+BenchmarkMutexMap_WriteHeavy-12    	 3901686	       312.6 ns/op	      15 B/op	       1 allocs/op
+BenchmarkMutexMap_WriteHeavy-12    	 3456688	       319.3 ns/op	      15 B/op	       1 allocs/op
+BenchmarkRWMap_ReadHeavy-12        	 5650555	       289.3 ns/op	      15 B/op	       1 allocs/op
+BenchmarkRWMap_ReadHeavy-12        	 4070167	       274.7 ns/op	      15 B/op	       1 allocs/op
+BenchmarkRWMap_ReadHeavy-12        	 5186690	       285.1 ns/op	      15 B/op	       1 allocs/op
+BenchmarkRWMap_WriteHeavy-12       	 4281794	       299.1 ns/op	      15 B/op	       1 allocs/op
+BenchmarkRWMap_WriteHeavy-12       	 4002410	       288.7 ns/op	      15 B/op	       1 allocs/op
+BenchmarkRWMap_WriteHeavy-12       	 4314476	       287.3 ns/op	      15 B/op	       1 allocs/op
+BenchmarkSyncMap_ReadHeavy-12      	17737624	        56.99 ns/op	      22 B/op	       2 allocs/op
+BenchmarkSyncMap_ReadHeavy-12      	28144766	        44.84 ns/op	      22 B/op	       2 allocs/op
+BenchmarkSyncMap_ReadHeavy-12      	28313572	        45.65 ns/op	      22 B/op	       2 allocs/op
+BenchmarkSyncMap_WriteHeavy-12     	11086381	       110.6 ns/op	      87 B/op	       4 allocs/op
+BenchmarkSyncMap_WriteHeavy-12     	 9932877	       112.3 ns/op	      87 B/op	       4 allocs/op
+BenchmarkSyncMap_WriteHeavy-12     	 7302698	       137.1 ns/op	      87 B/op	       4 allocs/op
+BenchmarkShardMap_ReadHeavy-12     	 9280497	       133.6 ns/op	      15 B/op	       1 allocs/op
+BenchmarkShardMap_ReadHeavy-12     	 8367996	       140.9 ns/op	      15 B/op	       1 allocs/op
+BenchmarkShardMap_ReadHeavy-12     	 9101630	       134.1 ns/op	      15 B/op	       1 allocs/op
+BenchmarkShardMap_WriteHeavy-12    	 7951995	       164.5 ns/op	      15 B/op	       1 allocs/op
+BenchmarkShardMap_WriteHeavy-12    	 7027764	       161.7 ns/op	      15 B/op	       1 allocs/op
+BenchmarkShardMap_WriteHeavy-12    	 7515133	       157.9 ns/op	      15 B/op	       1 allocs/op
+PASS
+ok  	ds12-panic	38.770s
+?   	ds12-panic/cmd/crash	[no test files]
+?   	ds12-panic/cmd/trace	[no test files]
