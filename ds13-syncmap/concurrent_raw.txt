@@ -1,0 +1,16 @@
+goos: windows
+goarch: amd64
+pkg: ds13
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkSyncMap_ConcurrentRead-12    	499561561	         1.404 ns/op
+BenchmarkSyncMap_ConcurrentRead-12    	136200480	         6.019 ns/op
+BenchmarkSyncMap_ConcurrentRead-12    	535321556	         1.345 ns/op
+BenchmarkSyncMap_ConcurrentRead-12    	172703246	         4.195 ns/op
+BenchmarkSyncMap_ConcurrentRead-12    	535610670	         1.327 ns/op
+BenchmarkRWMap_ConcurrentRead-12      	 5978641	       116.6 ns/op
+BenchmarkRWMap_ConcurrentRead-12      	 6163586	       116.3 ns/op
+BenchmarkRWMap_ConcurrentRead-12      	 5893243	       117.7 ns/op
+BenchmarkRWMap_ConcurrentRead-12      	 6563114	       111.2 ns/op
+BenchmarkRWMap_ConcurrentRead-12      	 5982008	       108.0 ns/op
+PASS
+ok  	ds13	9.748s

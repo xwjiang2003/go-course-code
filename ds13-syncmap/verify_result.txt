@@ -1,0 +1,26 @@
+=== RUN   TestInternalLayout
+--- PASS: TestInternalLayout (0.00s)
+=== RUN   TestProbeStates
+--- PASS: TestProbeStates (0.00s)
+=== RUN   TestBenchNumbers
+    verify_test.go:101: 并发读 sync.Map 1.40ns vs RWMutex 116.30ns = 82.8×
+    verify_test.go:111: 写多读少 sync.Map 120.60ns vs RWMutex 69.46ns = 慢 1.74×
+    verify_test.go:117: SyncMap_ReadHeavy = 28.89 ns/op
+    verify_test.go:117: RWMap_ReadHeavy = 34.17 ns/op
+    verify_test.go:117: SyncMap_KeyChurn = 772.20 ns/op
+    verify_test.go:117: RWMap_KeyChurn = 781.70 ns/op
+    verify_test.go:117: SyncMap_WriteHeavy = 120.60 ns/op
+    verify_test.go:117: RWMap_WriteHeavy = 69.46 ns/op
+    verify_test.go:117: SyncMap_LargeStable = 28.75 ns/op
+    verify_test.go:117: RWMap_LargeStable = 30.53 ns/op
+    verify_test.go:117: SyncMap_ConcurrentRead = 1.40 ns/op
+    verify_test.go:117: RWMap_ConcurrentRead = 116.30 ns/op
+--- PASS: TestBenchNumbers (0.00s)
+=== RUN   TestResultAllPass
+    verify_test.go:135: RESULT: ALL PASS
+--- PASS: TestResultAllPass (0.00s)
+PASS
+ok  	ds13	1.734s
+?   	ds13/cmd/copybug	[no test files]
+?   	ds13/cmd/layout	[no test files]
+?   	ds13/cmd/probe	[no test files]

@@ -1,0 +1,46 @@
+goos: windows
+goarch: amd64
+pkg: ds13
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkSyncMap_ReadHeavy-12      	 8603784	        28.89 ns/op
+BenchmarkSyncMap_ReadHeavy-12      	 7717834	        30.42 ns/op
+BenchmarkSyncMap_ReadHeavy-12      	 7825746	        27.95 ns/op
+BenchmarkSyncMap_ReadHeavy-12      	 7188534	        28.34 ns/op
+BenchmarkSyncMap_ReadHeavy-12      	 8783582	        29.54 ns/op
+BenchmarkRWMap_ReadHeavy-12        	 6872044	        34.04 ns/op
+BenchmarkRWMap_ReadHeavy-12        	 8596911	        34.17 ns/op
+BenchmarkRWMap_ReadHeavy-12        	 6922690	        34.69 ns/op
+BenchmarkRWMap_ReadHeavy-12        	 6472771	        36.87 ns/op
+BenchmarkRWMap_ReadHeavy-12        	 6990867	        32.76 ns/op
+BenchmarkSyncMap_KeyChurn-12       	  461457	       779.9 ns/op
+BenchmarkSyncMap_KeyChurn-12       	  802219	       811.0 ns/op
+BenchmarkSyncMap_KeyChurn-12       	  718648	       763.3 ns/op
+BenchmarkSyncMap_KeyChurn-12       	  420109	       638.3 ns/op
+BenchmarkSyncMap_KeyChurn-12       	  803347	       772.2 ns/op
+BenchmarkRWMap_KeyChurn-12         	 1000000	       660.3 ns/op
+BenchmarkRWMap_KeyChurn-12         	 1000000	       781.7 ns/op
+BenchmarkRWMap_KeyChurn-12         	 1000000	      1103 ns/op
+BenchmarkRWMap_KeyChurn-12         	  766894	       712.3 ns/op
+BenchmarkRWMap_KeyChurn-12         	 1000000	      1047 ns/op
+BenchmarkSyncMap_WriteHeavy-12     	 1937295	       126.6 ns/op
+BenchmarkSyncMap_WriteHeavy-12     	 2001774	       116.8 ns/op
+BenchmarkSyncMap_WriteHeavy-12     	 1995115	       123.5 ns/op
+BenchmarkSyncMap_WriteHeavy-12     	 1997996	       119.1 ns/op
+BenchmarkSyncMap_WriteHeavy-12     	 1882857	       120.6 ns/op
+BenchmarkRWMap_WriteHeavy-12       	 3346784	        64.41 ns/op
+BenchmarkRWMap_WriteHeavy-12       	 3213194	        69.65 ns/op
+BenchmarkRWMap_WriteHeavy-12       	 3119893	        69.46 ns/op
+BenchmarkRWMap_WriteHeavy-12       	 3322677	        76.00 ns/op
+BenchmarkRWMap_WriteHeavy-12       	 3258974	        68.09 ns/op
+BenchmarkSyncMap_LargeStable-12    	 9074306	        29.22 ns/op
+BenchmarkSyncMap_LargeStable-12    	 7744033	        28.53 ns/op
+BenchmarkSyncMap_LargeStable-12    	 7890375	        28.54 ns/op
+BenchmarkSyncMap_LargeStable-12    	 7981190	        28.75 ns/op
+BenchmarkSyncMap_LargeStable-12    	 8121166	        30.07 ns/op
+BenchmarkRWMap_LargeStable-12      	 7635651	        29.55 ns/op
+BenchmarkRWMap_LargeStable-12      	 7637619	        29.23 ns/op
+BenchmarkRWMap_LargeStable-12      	 8006778	        30.53 ns/op
+BenchmarkRWMap_LargeStable-12      	 7226259	        30.75 ns/op
+BenchmarkRWMap_LargeStable-12      	 7630335	        32.19 ns/op
+PASS
+ok  	ds13	17.043s

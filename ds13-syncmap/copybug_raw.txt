@@ -1,0 +1,3 @@
+original 里能看到 k2 吗？true
+无论结果如何都别依赖：dirty 是 map，浅拷贝后两份可能共享底层，行为未定义。
+官方注释：The zero Map is empty and ready for use. A Map must not be copied after first use.

@@ -1,0 +1,3 @@
+# ds13/cmd/copybug
+# [ds13/cmd/copybug]
+cmd\copybug\main.go:15:12: assignment copies lock value to copied: sync.Map contains sync.noCopy

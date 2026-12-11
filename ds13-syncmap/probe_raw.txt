@@ -1,0 +1,9 @@
+0 零值                               read.len=0   amended=false dirty.len=0   misses=0
+1 Store(k1)                        read.len=0   amended=true  dirty.len=1   misses=0
+2 Store(k2)  [dirty有2键]            read.len=0   amended=true  dirty.len=2   misses=0
+3 Load(k1) hit=true val=1 [miss+1] read.len=0   amended=true  dirty.len=2   misses=1
+4 Load(k1) hit=true val=1 [miss=2 触发提升] read.len=2   amended=false dirty.len=0   misses=0
+5 Load(k1) hit=true val=1 [read命中] read.len=2   amended=false dirty.len=0   misses=0
+6 Store(k1,100) entry同地址=true read指针同=true 新值=100
+7 Store(k3) [重建dirty]              read.len=2   amended=true  dirty.len=3   misses=0
+8 Load(不存在) [miss+1]               read.len=2   amended=true  dirty.len=3   misses=1
