@@ -1,0 +1,12 @@
+=== RUN   TestMemsetExtrapolation
+--- PASS: TestMemsetExtrapolation (0.00s)
+=== RUN   TestBitmap125MB
+--- PASS: TestBitmap125MB (0.00s)
+=== RUN   TestBloomNoFalseNegative
+--- PASS: TestBloomNoFalseNegative (0.00s)
+=== RUN   TestBloomParamFormula
+--- PASS: TestBloomParamFormula (0.00s)
+PASS
+ok  	ds14-set	1.566s
+?   	ds14-set/cmd/bloom	[no test files]
+?   	ds14-set/cmd/memset	[no test files]

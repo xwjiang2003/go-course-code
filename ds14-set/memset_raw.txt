@@ -1,0 +1,9 @@
+=== map[int]struct{} 逐规模实测（Go go1.25.14）===
+n	heapDelta(B)	perElem(B)	extrapolate1e9(GB)
+1000000	37837856	37.84	37.84
+2000000	75661360	37.83	37.83
+4000000	151327968	37.83	37.83
+8000000	302650416	37.83	37.83
+=== 10 亿 bit 位图实测 ===
+bitset 10亿bit: heapDelta=125001728 B = 125.00 MB (十进制) = 119.21 MiB
+set bit0=true bit1=true bit(N-1)=true
