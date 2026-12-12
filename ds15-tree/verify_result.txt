@@ -1,0 +1,21 @@
+=== RUN   TestTraversalSequences
+--- PASS: TestTraversalSequences (0.00s)
+=== RUN   TestRecursiveIterativeAgree
+--- PASS: TestRecursiveIterativeAgree (0.00s)
+=== RUN   TestStackDepth
+--- PASS: TestStackDepth (0.00s)
+=== RUN   TestEmptyTree
+--- PASS: TestEmptyTree (0.00s)
+=== RUN   TestProbeRaw
+--- PASS: TestProbeRaw (0.00s)
+=== RUN   TestBenchRaw
+--- PASS: TestBenchRaw (0.00s)
+=== RUN   TestDeepRaw
+--- PASS: TestDeepRaw (0.00s)
+=== RUN   TestAllPass
+    verify_test.go:151: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds15-tree	1.586s
+?   	ds15-tree/cmd/deeprec	[no test files]
+?   	ds15-tree/cmd/probe	[no test files]

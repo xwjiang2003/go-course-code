@@ -1,0 +1,26 @@
+goos: windows
+goarch: amd64
+pkg: ds15-tree
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkPreorderRecursive-12    	10067901	        34.77 ns/op	      64 B/op	       1 allocs/op
+BenchmarkPreorderRecursive-12    	10598396	        36.38 ns/op	      64 B/op	       1 allocs/op
+BenchmarkPreorderRecursive-12    	 9510021	        36.57 ns/op	      64 B/op	       1 allocs/op
+BenchmarkPreorderRecursive-12    	 9708789	        35.07 ns/op	      64 B/op	       1 allocs/op
+BenchmarkPreorderRecursive-12    	10244006	        35.41 ns/op	      64 B/op	       1 allocs/op
+BenchmarkPreorderIterative-12    	 5231478	        86.36 ns/op	     112 B/op	       3 allocs/op
+BenchmarkPreorderIterative-12    	 5213212	        63.90 ns/op	     112 B/op	       3 allocs/op
+BenchmarkPreorderIterative-12    	 5161652	        67.71 ns/op	     112 B/op	       3 allocs/op
+BenchmarkPreorderIterative-12    	 4816962	        64.85 ns/op	     112 B/op	       3 allocs/op
+BenchmarkPreorderIterative-12    	 5158501	        63.95 ns/op	     112 B/op	       3 allocs/op
+BenchmarkSkewRecursive-12        	   78673	      4644 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewRecursive-12        	   77211	      4475 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewRecursive-12        	   81456	      4513 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewRecursive-12        	   73449	      4413 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewRecursive-12        	   80665	      5761 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewIterative-12        	   93468	      3867 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewIterative-12        	   86509	      3953 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewIterative-12        	   88513	      3986 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewIterative-12        	   96642	      4009 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSkewIterative-12        	   90027	      4069 ns/op	    8192 B/op	       1 allocs/op
+PASS
+ok  	ds15-tree	9.898s
