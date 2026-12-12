@@ -1,0 +1,22 @@
+=== RUN   TestBasicInsertSearch
+--- PASS: TestBasicInsertSearch (0.00s)
+=== RUN   TestDeleteThreeCases
+=== RUN   TestDeleteThreeCases/leaf
+=== RUN   TestDeleteThreeCases/oneChild
+=== RUN   TestDeleteThreeCases/twoChildren
+=== RUN   TestDeleteThreeCases/deleteRoot
+=== RUN   TestDeleteThreeCases/deleteAll
+--- PASS: TestDeleteThreeCases (0.00s)
+    --- PASS: TestDeleteThreeCases/leaf (0.00s)
+    --- PASS: TestDeleteThreeCases/oneChild (0.00s)
+    --- PASS: TestDeleteThreeCases/twoChildren (0.00s)
+    --- PASS: TestDeleteThreeCases/deleteRoot (0.00s)
+    --- PASS: TestDeleteThreeCases/deleteAll (0.00s)
+=== RUN   TestAllPass
+    verify_test.go:127: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+=== RUN   TestDegenerationMeasured
+--- PASS: TestDegenerationMeasured (0.00s)
+PASS
+ok  	ds16-bst	1.612s
+?   	ds16-bst/cmd/probe	[no test files]

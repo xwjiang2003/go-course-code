@@ -1,0 +1,22 @@
+goos: windows
+goarch: amd64
+pkg: ds16-bst
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkSearchRandomTree-12        	78889498	        27.87 ns/op
+BenchmarkSearchRandomTree-12        	100000000	        28.17 ns/op
+BenchmarkSearchRandomTree-12        	73394270	        28.81 ns/op
+BenchmarkSearchRandomTree-12        	74840496	        27.31 ns/op
+BenchmarkSearchRandomTree-12        	83751800	        27.70 ns/op
+BenchmarkSearchDegenerateTree-12    	 2144803	      1106 ns/op
+BenchmarkSearchDegenerateTree-12    	 2168150	      1095 ns/op
+BenchmarkSearchDegenerateTree-12    	 2162791	      1127 ns/op
+BenchmarkSearchDegenerateTree-12    	 2202280	      1102 ns/op
+BenchmarkSearchDegenerateTree-12    	 2270067	      1117 ns/op
+BenchmarkSearchSliceLinear-12       	 4427550	       551.9 ns/op
+BenchmarkSearchSliceLinear-12       	 4358050	       557.2 ns/op
+BenchmarkSearchSliceLinear-12       	 4839100	       560.1 ns/op
+BenchmarkSearchSliceLinear-12       	 4523047	       539.3 ns/op
+BenchmarkSearchSliceLinear-12       	 4304394	       562.3 ns/op
+PASS
+ok  	ds16-bst	44.808s
+?   	ds16-bst/cmd/probe	[no test files]
