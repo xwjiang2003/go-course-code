@@ -1,0 +1,16 @@
+=== RUN   TestAllPass
+    verify_test.go:10: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+=== RUN   TestFourRotations
+--- PASS: TestFourRotations (0.00s)
+=== RUN   TestAVLInvariant
+--- PASS: TestAVLInvariant (0.00s)
+=== RUN   TestRBProperties
+--- PASS: TestRBProperties (0.00s)
+=== RUN   TestSelfBalanceBeatsDegenerate
+--- PASS: TestSelfBalanceBeatsDegenerate (0.00s)
+=== RUN   TestMapRangeNotFixed
+--- PASS: TestMapRangeNotFixed (0.00s)
+PASS
+ok  	ds17-balance	0.162s
+?   	ds17-balance/cmd/probe	[no test files]

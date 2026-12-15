@@ -1,0 +1,42 @@
+goos: windows
+goarch: amd64
+pkg: ds17-balance
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkSearchAVL-12              	274455468	         8.513 ns/op
+BenchmarkSearchAVL-12              	305615025	         8.279 ns/op
+BenchmarkSearchAVL-12              	274058073	         8.114 ns/op
+BenchmarkSearchAVL-12              	281229379	         8.198 ns/op
+BenchmarkSearchAVL-12              	303477778	         8.259 ns/op
+BenchmarkSearchRedBlack-12         	288630448	         8.272 ns/op
+BenchmarkSearchRedBlack-12         	288755707	         8.223 ns/op
+BenchmarkSearchRedBlack-12         	293444845	         8.290 ns/op
+BenchmarkSearchRedBlack-12         	291505599	         8.278 ns/op
+BenchmarkSearchRedBlack-12         	285385344	         8.485 ns/op
+BenchmarkSearchDegenerateBST-12    	 4182866	       573.8 ns/op
+BenchmarkSearchDegenerateBST-12    	 4230984	       573.6 ns/op
+BenchmarkSearchDegenerateBST-12    	 4157631	       574.1 ns/op
+BenchmarkSearchDegenerateBST-12    	 4150836	       575.7 ns/op
+BenchmarkSearchDegenerateBST-12    	 4117702	       582.5 ns/op
+BenchmarkSearchMap-12              	423404979	         5.705 ns/op
+BenchmarkSearchMap-12              	433771339	         5.591 ns/op
+BenchmarkSearchMap-12              	433221441	         5.585 ns/op
+BenchmarkSearchMap-12              	426505087	         5.518 ns/op
+BenchmarkSearchMap-12              	429976144	         5.670 ns/op
+BenchmarkSearchSortedSlice-12      	234256842	         9.983 ns/op
+BenchmarkSearchSortedSlice-12      	246516388	        10.23 ns/op
+BenchmarkSearchSortedSlice-12      	236102722	        10.21 ns/op
+BenchmarkSearchSortedSlice-12      	246414488	         9.906 ns/op
+BenchmarkSearchSortedSlice-12      	239121848	         9.825 ns/op
+BenchmarkInsertAVL-12              	   12951	    187183 ns/op
+BenchmarkInsertAVL-12              	   12746	    187210 ns/op
+BenchmarkInsertAVL-12              	   12885	    189673 ns/op
+BenchmarkInsertAVL-12              	   13005	    186221 ns/op
+BenchmarkInsertAVL-12              	   12772	    186740 ns/op
+BenchmarkInsertRedBlack-12         	   54379	     45501 ns/op
+BenchmarkInsertRedBlack-12         	   52879	     46913 ns/op
+BenchmarkInsertRedBlack-12         	   51760	     45747 ns/op
+BenchmarkInsertRedBlack-12         	   50688	     46054 ns/op
+BenchmarkInsertRedBlack-12         	   52837	     47038 ns/op
+PASS
+ok  	ds17-balance	115.552s
+?   	ds17-balance/cmd/probe	[no test files]
