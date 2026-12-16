@@ -1,0 +1,21 @@
+=== RUN   TestHeapProperties
+--- PASS: TestHeapProperties (0.00s)
+=== RUN   TestMaxHeapProperty
+--- PASS: TestMaxHeapProperty (0.00s)
+=== RUN   TestTopKSmallCorrect
+--- PASS: TestTopKSmallCorrect (0.01s)
+=== RUN   TestTopKBigWrongIsWrong
+    verify_test.go:71: 选反堆与正确结果有 99/100 位不同（证明选反会出错）
+--- PASS: TestTopKBigWrongIsWrong (0.01s)
+=== RUN   TestFloydFewerComparisons
+    verify_test.go:81: Floyd=188174 push=227804 倍数=1.21
+--- PASS: TestFloydFewerComparisons (0.01s)
+=== RUN   TestTopKFewerComparisons
+    verify_test.go:91: 堆TopK=108509 全排序=1755163 倍数=16.18
+--- PASS: TestTopKFewerComparisons (0.03s)
+=== RUN   TestAllPass
+    verify_test.go:95: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds18-heap	0.170s
+?   	ds18-heap/cmd/probe	[no test files]

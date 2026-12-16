@@ -1,0 +1,32 @@
+goos: windows
+goarch: amd64
+pkg: ds18-heap
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkTopKHeap-12      	    1760	   1376787 ns/op
+BenchmarkTopKHeap-12      	    1662	   1410699 ns/op
+BenchmarkTopKHeap-12      	    1798	   1463166 ns/op
+BenchmarkTopKHeap-12      	    1627	   1424932 ns/op
+BenchmarkTopKHeap-12      	    1782	   1347899 ns/op
+BenchmarkTopKSort-12      	       7	 330317600 ns/op
+BenchmarkTopKSort-12      	       7	 328980957 ns/op
+BenchmarkTopKSort-12      	       7	 331504443 ns/op
+BenchmarkTopKSort-12      	       7	 333174071 ns/op
+BenchmarkTopKSort-12      	       6	 334802450 ns/op
+BenchmarkBuildFloyd-12    	      91	  26804851 ns/op
+BenchmarkBuildFloyd-12    	      87	  27164730 ns/op
+BenchmarkBuildFloyd-12    	      85	  26728167 ns/op
+BenchmarkBuildFloyd-12    	      91	  27113675 ns/op
+BenchmarkBuildFloyd-12    	      90	  26711467 ns/op
+BenchmarkBuildPush-12     	      33	  68865573 ns/op
+BenchmarkBuildPush-12     	      33	  70198736 ns/op
+BenchmarkBuildPush-12     	      33	  69726488 ns/op
+BenchmarkBuildPush-12     	      31	  69489603 ns/op
+BenchmarkBuildPush-12     	      36	  69011453 ns/op
+BenchmarkSortAll-12       	      13	 175635346 ns/op
+BenchmarkSortAll-12       	      13	 174864969 ns/op
+BenchmarkSortAll-12       	      14	 170630414 ns/op
+BenchmarkSortAll-12       	      13	 171794731 ns/op
+BenchmarkSortAll-12       	      14	 168398986 ns/op
+PASS
+ok  	ds18-heap	64.512s
+?   	ds18-heap/cmd/probe	[no test files]
