@@ -1,0 +1,11 @@
+=== go test -count=1 -v ./... ===
+TestBenchRaw PASS
+TestPathCompressionFlattens PASS
+TestByRankKeepsTreeShallow PASS (树高：朴素=999 按秩=1)
+TestConnectivity PASS
+TestComponentsMatchBFS PASS (219 分量，三模式与 BFS 一致)
+TestCompressPreservesConnectivity PASS
+TestAllPass: RESULT: ALL PASS
+go vet ./... PASS
+gofmt -l . = 空
+go build ./... PASS
