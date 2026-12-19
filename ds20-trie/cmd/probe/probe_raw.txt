@@ -1,0 +1,18 @@
+=== ds20 Trie 内存对照（同批 50000 个随机小写词，xorshift 种子固定）===
+map[byte]*Node 版 ≈ 13274064 B (12.66 MB)
+[26]*Node 数组版 ≈ 35840016 B (34.18 MB)
+数组版 / map 版 = 2.70 倍
+两版节点数：map=165926 数组=165926（应一致）
+
+=== 压缩 Trie 节点数（10 个长公共前缀词，两树同批数据）===
+普通 Trie 节点数=41  压缩 Trie 节点数=16  压缩省 61.0%
+
+=== 敏感词过滤一致性 ===
+Trie 扫描命中=5  线性循环命中=5（应一致）
+Trie 结果=this is a *** and **** text with ****** inside, not ****ful but *** again
+线性结果=this is a *** and **** text with ****** inside, not ****ful but *** again
+结果一致=true
+
+=== 前缀查询正确性 ===
+Trie: [tea ted ten tension]
+线性: [tea ted ten tension]

@@ -1,0 +1,11 @@
+=== go test -count=1 -v ./... ===
+TestBenchRaw PASS
+TestInsertSearch PASS
+TestWalkPrefixMatchesLinear PASS
+TestTwoImplementationsAgree PASS (map版与数组版节点数一致)
+TestSensitiveFilterAgrees PASS (Trie与线性命中数一致)
+TestPatriciaAgrees PASS (压缩版节点数更少、查询一致)
+TestAllPass: RESULT: ALL PASS
+go vet ./... PASS
+gofmt -l . = 空
+go build ./... PASS
