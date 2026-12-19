@@ -1,0 +1,14 @@
+=== RUN   TestSearchAllKeys
+--- PASS: TestSearchAllKeys (0.00s)
+=== RUN   TestRangeMatchesLinear
+--- PASS: TestRangeMatchesLinear (0.00s)
+=== RUN   TestLeafChainAndHeight
+--- PASS: TestLeafChainAndHeight (0.00s)
+=== RUN   TestHeightCompareNumbers
+--- PASS: TestHeightCompareNumbers (0.00s)
+=== RUN   TestAllPass
+RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds21-btree	1.604s
+?   	ds21-btree/cmd/probe	[no test files]

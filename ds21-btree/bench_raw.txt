@@ -1,0 +1,21 @@
+goos: windows
+goarch: amd64
+pkg: ds21-btree
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkMapLookup-12       	75231571	        29.76 ns/op
+BenchmarkMapLookup-12       	78653139	        32.09 ns/op
+BenchmarkMapLookup-12       	77928908	        30.28 ns/op
+BenchmarkMapLookup-12       	84574045	        28.13 ns/op
+BenchmarkMapLookup-12       	89859033	        28.96 ns/op
+BenchmarkBinarySearch-12    	 6642879	       351.0 ns/op
+BenchmarkBinarySearch-12    	 7501122	       351.0 ns/op
+BenchmarkBinarySearch-12    	 7923906	       363.8 ns/op
+BenchmarkBinarySearch-12    	 5337603	       417.0 ns/op
+BenchmarkBinarySearch-12    	 7144323	       364.1 ns/op
+BenchmarkBPlusSearch-12     	 5922009	       939.0 ns/op
+BenchmarkBPlusSearch-12     	 4596982	       438.9 ns/op
+BenchmarkBPlusSearch-12     	 5415508	       479.8 ns/op
+BenchmarkBPlusSearch-12     	 5821018	       540.8 ns/op
+BenchmarkBPlusSearch-12     	 5266952	       449.2 ns/op
+PASS
+ok  	ds21-btree	72.192s
