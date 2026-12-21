@@ -1,0 +1,12 @@
+=== RUN   TestCorrectness
+--- PASS: TestCorrectness (0.00s)
+=== RUN   TestStability
+--- PASS: TestStability (0.00s)
+=== RUN   TestAdaptive
+--- PASS: TestAdaptive (0.00s)
+=== RUN   TestAllPass
+RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds22-sort	0.120s
+?   	ds22-sort/cmd/probe	[no test files]

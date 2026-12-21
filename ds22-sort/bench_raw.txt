@@ -1,0 +1,66 @@
+goos: windows
+goarch: amd64
+pkg: ds22-sort
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkSmallN/insert_n8-12         	57084684	        39.92 ns/op
+BenchmarkSmallN/insert_n8-12         	66763658	        40.78 ns/op
+BenchmarkSmallN/insert_n8-12         	60295749	        39.50 ns/op
+BenchmarkSmallN/insert_n8-12         	64130654	        40.14 ns/op
+BenchmarkSmallN/insert_n8-12         	63944410	        40.80 ns/op
+BenchmarkSmallN/stdsort_n8-12        	61911357	        39.03 ns/op
+BenchmarkSmallN/stdsort_n8-12        	65705720	        39.25 ns/op
+BenchmarkSmallN/stdsort_n8-12        	61497615	        39.87 ns/op
+BenchmarkSmallN/stdsort_n8-12        	67118785	        40.14 ns/op
+BenchmarkSmallN/stdsort_n8-12        	61619989	        40.19 ns/op
+BenchmarkSmallN/insert_n16-12        	22650248	       115.6 ns/op
+BenchmarkSmallN/insert_n16-12        	20644006	       118.3 ns/op
+BenchmarkSmallN/insert_n16-12        	21159300	       112.9 ns/op
+BenchmarkSmallN/insert_n16-12        	21790269	       116.3 ns/op
+BenchmarkSmallN/insert_n16-12        	19886200	       116.2 ns/op
+BenchmarkSmallN/stdsort_n16-12       	23600722	       123.0 ns/op
+BenchmarkSmallN/stdsort_n16-12       	20364316	       113.4 ns/op
+BenchmarkSmallN/stdsort_n16-12       	20596526	       109.7 ns/op
+BenchmarkSmallN/stdsort_n16-12       	23430200	       118.3 ns/op
+BenchmarkSmallN/stdsort_n16-12       	19181431	       109.7 ns/op
+BenchmarkSmallN/insert_n32-12        	 9391114	       276.1 ns/op
+BenchmarkSmallN/insert_n32-12        	 8225535	       270.6 ns/op
+BenchmarkSmallN/insert_n32-12        	 8861554	       282.2 ns/op
+BenchmarkSmallN/insert_n32-12        	 8380938	       272.9 ns/op
+BenchmarkSmallN/insert_n32-12        	 8735060	       274.5 ns/op
+BenchmarkSmallN/stdsort_n32-12       	 8722701	       278.9 ns/op
+BenchmarkSmallN/stdsort_n32-12       	 8419303	       288.4 ns/op
+BenchmarkSmallN/stdsort_n32-12       	 8334889	       276.2 ns/op
+BenchmarkSmallN/stdsort_n32-12       	 9006888	       281.7 ns/op
+BenchmarkSmallN/stdsort_n32-12       	 8681280	       271.7 ns/op
+BenchmarkSmallN/insert_n64-12        	 2408349	      1010 ns/op
+BenchmarkSmallN/insert_n64-12        	 2453798	      1037 ns/op
+BenchmarkSmallN/insert_n64-12        	 2315811	      1048 ns/op
+BenchmarkSmallN/insert_n64-12        	 2251482	      1066 ns/op
+BenchmarkSmallN/insert_n64-12        	 2189464	      1089 ns/op
+BenchmarkSmallN/stdsort_n64-12       	 3135357	       706.4 ns/op
+BenchmarkSmallN/stdsort_n64-12       	 3448732	       701.6 ns/op
+BenchmarkSmallN/stdsort_n64-12       	 3477055	       700.4 ns/op
+BenchmarkSmallN/stdsort_n64-12       	 3437298	       669.5 ns/op
+BenchmarkSmallN/stdsort_n64-12       	 3395084	       704.4 ns/op
+BenchmarkSmallN/insert_n128-12       	  604074	      4039 ns/op
+BenchmarkSmallN/insert_n128-12       	  625801	      4011 ns/op
+BenchmarkSmallN/insert_n128-12       	  598168	      4139 ns/op
+BenchmarkSmallN/insert_n128-12       	  702112	      4222 ns/op
+BenchmarkSmallN/insert_n128-12       	  604647	      4016 ns/op
+BenchmarkSmallN/stdsort_n128-12      	 1461265	      1560 ns/op
+BenchmarkSmallN/stdsort_n128-12      	 1483910	      1642 ns/op
+BenchmarkSmallN/stdsort_n128-12      	 1405384	      1578 ns/op
+BenchmarkSmallN/stdsort_n128-12      	 3026527	       800.4 ns/op
+BenchmarkSmallN/stdsort_n128-12      	 3072376	       786.5 ns/op
+BenchmarkSmallN/insert_n1024-12      	   18992	    128828 ns/op
+BenchmarkSmallN/insert_n1024-12      	   16162	    257577 ns/op
+BenchmarkSmallN/insert_n1024-12      	    9646	    247579 ns/op
+BenchmarkSmallN/insert_n1024-12      	    9836	    249756 ns/op
+BenchmarkSmallN/insert_n1024-12      	    9392	    255584 ns/op
+BenchmarkSmallN/stdsort_n1024-12     	  100384	     21176 ns/op
+BenchmarkSmallN/stdsort_n1024-12     	  110739	     21411 ns/op
+BenchmarkSmallN/stdsort_n1024-12     	  118592	     21089 ns/op
+BenchmarkSmallN/stdsort_n1024-12     	  106767	     20798 ns/op
+BenchmarkSmallN/stdsort_n1024-12     	  126658	     21329 ns/op
+PASS
+ok  	ds22-sort	177.952s
