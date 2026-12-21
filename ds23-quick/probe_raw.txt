@@ -1,0 +1,47 @@
+n=2000  (n*(n-1)/2 = 1999000)
+
+[random]
+  LomutoLast     cmp=     23472 swap=     10534 depth=22
+  LomutoMid      cmp=     23895 swap=     12519 depth=26
+  LomutoMedian3  cmp=     22388 swap=     12659 depth=21
+  HoareMid       cmp=     31852 swap=      5383 depth=26
+  ThreeWayMid    cmp=     23604 swap=     16631 depth=21
+  ShortSide      cmp=     23472 swap=     10534 depth=8
+
+[sorted]
+  LomutoLast     cmp=   1999000 swap=         0 depth=2000
+  LomutoMid      cmp=     17964 swap=      2046 depth=11
+  LomutoMedian3  cmp=     17964 swap=      2046 depth=11
+  HoareMid       cmp=     23951 swap=         0 depth=12
+  ThreeWayMid    cmp=     20902 swap=      9936 depth=17
+  ShortSide      cmp=   1999000 swap=         0 depth=2
+
+[reverse]
+  LomutoLast     cmp=   1999000 swap=      1000 depth=2000
+  LomutoMid      cmp=     18799 swap=     10442 depth=14
+  LomutoMedian3  cmp=     32880 swap=     15688 depth=24
+  HoareMid       cmp=     23952 swap=      1000 depth=12
+  ThreeWayMid    cmp=     20741 swap=      9840 depth=17
+  ShortSide      cmp=   1999000 swap=      1000 depth=2
+
+[equal]
+  LomutoLast     cmp=   1999000 swap=      1999 depth=2000
+  LomutoMid      cmp=   1999000 swap=      3998 depth=2000
+  LomutoMedian3  cmp=   1999000 swap=      3998 depth=2000
+  HoareMid       cmp=     25726 swap=     10864 depth=12
+  ThreeWayMid    cmp=      2000 swap=         0 depth=2
+  ShortSide      cmp=   1999000 swap=      1999 depth=2
+
+[few]
+  LomutoLast     cmp=    257639 swap=      6285 depth=274
+  LomutoMid      cmp=    256794 swap=      7191 depth=272
+  LomutoMedian3  cmp=    256743 swap=      7192 depth=271
+  HoareMid       cmp=     26698 swap=      9111 depth=17
+  ThreeWayMid    cmp=      5662 swap=      3649 depth=5
+  ShortSide      cmp=    257639 swap=      6285 depth=4
+
+sort.Ints random   sorted=true
+sort.Ints sorted   sorted=true
+sort.Ints reverse  sorted=true
+sort.Ints equal    sorted=true
+sort.Ints few      sorted=true

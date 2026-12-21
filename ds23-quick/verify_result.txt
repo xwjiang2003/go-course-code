@@ -1,0 +1,14 @@
+=== RUN   TestCorrectness
+--- PASS: TestCorrectness (0.00s)
+=== RUN   TestProbeNumbers
+--- PASS: TestProbeNumbers (0.03s)
+=== RUN   TestKeyRatios
+--- PASS: TestKeyRatios (0.01s)
+=== RUN   TestSortIntsReference
+--- PASS: TestSortIntsReference (0.00s)
+=== RUN   TestAllPass
+RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds23-quick	0.177s
+?   	ds23-quick/cmd/probe	[no test files]
