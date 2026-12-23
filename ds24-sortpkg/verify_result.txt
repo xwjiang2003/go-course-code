@@ -1,0 +1,14 @@
+=== RUN   TestCorrectness
+--- PASS: TestCorrectness (0.00s)
+=== RUN   TestProbeNumbers
+--- PASS: TestProbeNumbers (0.01s)
+=== RUN   TestStability
+--- PASS: TestStability (0.01s)
+=== RUN   TestBenchSanity
+--- PASS: TestBenchSanity (0.00s)
+=== RUN   TestAllPass
+RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds24-sortpkg	0.918s
+?   	ds24-sortpkg/cmd/probe	[no test files]
