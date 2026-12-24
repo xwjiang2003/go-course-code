@@ -1,0 +1,34 @@
+DUP naive=3 cmp=1 lower=1 cmp=3 upper=4 cmp=3 range=[1,4)
+DUP_EDGE lower(4)=5 upper(4)=6 lower(5)=6 upper(5)=6
+CLASSIC x=16 closed=4 cmp=4 halfopen=4 cmp=4
+  CLOSED_ROUND 1 lo=0 hi=11 mid=5 val=23 taken=left next=[0,4] inv=true
+  CLOSED_ROUND 2 lo=0 hi=4 mid=2 val=8 taken=right next=[3,4] inv=true
+  CLOSED_ROUND 3 lo=3 hi=4 mid=3 val=12 taken=right next=[4,4] inv=true
+  CLOSED_ROUND 4 lo=4 hi=4 mid=4 val=16 taken=hit next=[4,4] inv=true
+  HALF_ROUND 1 lo=0 hi=12 mid=6 val=38 taken=left next=[0,6) inv=true
+  HALF_ROUND 2 lo=0 hi=6 mid=3 val=12 taken=right next=[4,6) inv=true
+  HALF_ROUND 3 lo=4 hi=6 mid=5 val=23 taken=left next=[4,5) inv=true
+  HALF_ROUND 4 lo=4 hi=5 mid=4 val=16 taken=hit next=[4,5) inv=true
+CLASSIC x=30 closed=-1 cmp=3 halfopen=-1 cmp=3
+  CLOSED_ROUND 1 lo=0 hi=11 mid=5 val=23 taken=right next=[6,11] inv=true
+  CLOSED_ROUND 2 lo=6 hi=11 mid=8 val=72 taken=left next=[6,7] inv=true
+  CLOSED_ROUND 3 lo=6 hi=7 mid=6 val=38 taken=left next=[6,5] inv=true
+  HALF_ROUND 1 lo=0 hi=12 mid=6 val=38 taken=left next=[0,6) inv=true
+  HALF_ROUND 2 lo=0 hi=6 mid=3 val=12 taken=right next=[4,6) inv=true
+  HALF_ROUND 3 lo=4 hi=6 mid=5 val=23 taken=right next=[6,6) inv=true
+INVARIANT result=4 rounds=4 violations=0
+ROTATED x=0 idx=4 cmp=3
+  ROT_ROUND 1 lo=0 hi=6 mid=3 val=7 leftSorted=true
+  ROT_ROUND 2 lo=4 hi=6 mid=5 val=1 leftSorted=true
+  ROT_ROUND 3 lo=4 hi=4 mid=4 val=0 leftSorted=true
+ROTATED x=3 idx=-1 cmp=3
+  ROT_ROUND 1 lo=0 hi=6 mid=3 val=7 leftSorted=true
+  ROT_ROUND 2 lo=4 hi=6 mid=5 val=1 leftSorted=true
+  ROT_ROUND 3 lo=6 hi=6 mid=6 val=2 leftSorted=true
+ROTATED x=7 idx=3 cmp=1
+  ROT_ROUND 1 lo=0 hi=6 mid=3 val=7 leftSorted=true
+ROTATED_DUP x=3 idx=5 cmp=5
+MID32 l=1500000000 r=2000000000 naive=-397483648 safe=1750000000
+COUNT n=1000 linear_last=1000 binary_last=9 linear_mid=501 binary_mid=1
+COUNT n=100000 linear_last=100000 binary_last=16 linear_mid=50001 binary_mid=1
+COUNT n=10000000 linear_last=10000000 binary_last=23 linear_mid=5000001 binary_mid=1
