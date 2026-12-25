@@ -1,0 +1,13 @@
+=== RUN   TestProbeFacts
+--- PASS: TestProbeFacts (0.00s)
+=== RUN   TestProbeNumbers
+--- PASS: TestProbeNumbers (0.00s)
+=== RUN   TestRandomBruteForce
+--- PASS: TestRandomBruteForce (0.01s)
+=== RUN   TestBenchMedians
+BENCH sample count check OK: 30 cases
+--- PASS: TestBenchMedians (0.00s)
+PASS
+ok  	ds26-search	1.180s
+?   	ds26-search/cmd/probe	[no test files]
+RESULT: ALL PASS

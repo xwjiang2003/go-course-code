@@ -1,0 +1,12 @@
+=== DEMO ===
+DEMO=[7 2 9 4 1 8 3 6] K=3 MAXVAL=10 TOPK=[9 8 7] KTH=7
+INSERT rounds=7 cmp=20
+HEAP cmp=5 replace=2 steps=8
+SELECT rounds=4 pivot_first=4
+COUNT buckets=11 steps=8
+=== TWO_SUM ===
+TS=[3 8 11 5 6 13] target=24 pair=(2,5) naive_cmp=12 map_lookups=6 trace_steps=6
+BIG10000 naive_cmp=49995000 map_lookups=10000
+=== VALUE_RANGE ===
+M=1000 ok=true M=100000000 err=counting range too wide alloc_int64_bytes=800000008
+TRACE written: trace.json
