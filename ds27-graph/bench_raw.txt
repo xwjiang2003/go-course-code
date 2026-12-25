@@ -1,0 +1,57 @@
+goos: windows
+goarch: amd64
+pkg: ds27-graph
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkScanMatrix/n100-12         	   37887	      7195 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n100-12         	   31177	      8591 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n100-12         	   28412	      8417 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n100-12         	   29022	      8520 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n100-12         	   25575	      9485 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n1000-12        	     298	    807290 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n1000-12        	     333	    709624 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n1000-12        	     350	    690949 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n1000-12        	     336	    828586 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n1000-12        	     418	    564851 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n3000-12        	      45	   8235596 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n3000-12        	      31	   7203619 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n3000-12        	      27	   7922163 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n3000-12        	      37	   7997341 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanMatrix/n3000-12        	      32	   9528866 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n100-12            	  377259	       614.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n100-12            	  482780	       468.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n100-12            	  447060	       493.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n100-12            	  528482	       547.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n100-12            	  645646	       598.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n1000-12           	   38660	      5711 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n1000-12           	   41601	      5148 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n1000-12           	   43867	      5663 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n1000-12           	   49112	      4557 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n1000-12           	   49886	      4716 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n3000-12           	   16754	     14093 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n3000-12           	   17446	     14014 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n3000-12           	   16155	     14418 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n3000-12           	   12236	     17732 ns/op	       0 B/op	       0 allocs/op
+BenchmarkScanAdj/n3000-12           	   14096	     16003 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBuildMatrix/n1000-12       	    1682	    183872 ns/op	 1007619 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n1000-12       	    1476	    172482 ns/op	 1007617 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n1000-12       	    1315	    153173 ns/op	 1007620 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n1000-12       	    1600	    208546 ns/op	 1007616 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n1000-12       	    1740	    158952 ns/op	 1007616 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n10000-12      	      24	   8928038 ns/op	100007936 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n10000-12      	      26	  11587296 ns/op	100007943 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n10000-12      	      21	  12309700 ns/op	100007936 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n10000-12      	      13	  19333154 ns/op	100007936 B/op	       1 allocs/op
+BenchmarkBuildMatrix/n10000-12      	      13	  17423338 ns/op	100007936 B/op	       1 allocs/op
+BenchmarkBuildAdj/n1000-12          	    1647	    131798 ns/op	   92288 B/op	    3184 allocs/op
+BenchmarkBuildAdj/n1000-12          	    2245	    225381 ns/op	   92288 B/op	    3184 allocs/op
+BenchmarkBuildAdj/n1000-12          	    1586	    172954 ns/op	   92288 B/op	    3184 allocs/op
+BenchmarkBuildAdj/n1000-12          	     966	    233631 ns/op	   92288 B/op	    3184 allocs/op
+BenchmarkBuildAdj/n1000-12          	    1483	    151441 ns/op	   92288 B/op	    3184 allocs/op
+BenchmarkBuildAdj/n10000-12         	     132	   2000987 ns/op	  946178 B/op	   32195 allocs/op
+BenchmarkBuildAdj/n10000-12         	     154	   1839006 ns/op	  946180 B/op	   32195 allocs/op
+BenchmarkBuildAdj/n10000-12         	     124	   2099544 ns/op	  946177 B/op	   32195 allocs/op
+BenchmarkBuildAdj/n10000-12         	     100	   2026193 ns/op	  946178 B/op	   32195 allocs/op
+BenchmarkBuildAdj/n10000-12         	     138	   1934703 ns/op	  946180 B/op	   32195 allocs/op
+PASS
+ok  	ds27-graph	18.665s
+?   	ds27-graph/cmd/probe	[no test files]

@@ -1,0 +1,11 @@
+DEMO n=6 edges=7 arcs=14 cells=36 used=14 empty=22 waste_pct=61.1
+ADJ 0:[1 2] 1:[0 3] 2:[0 3 4] 3:[1 2 5] 4:[2 5] 5:[3 4]
+BFS order=[0 1 2 3 4 5] steps=7 max_depth=3
+DEPTH 0:0 1:1 2:1 3:2 4:2 5:3
+DFS order=[0 1 3 2 4 5] steps=12
+CYCLE_U checks=6 trigger=6 ring=[0 2 3 1 0]
+CYCLE_DAG checks=7 backedges=0
+CYCLE_DIR checks=3 trigger=3 edge=5->2
+MEM n=100000 m=300000 matrix_bytes=10000000000 adj_bytes=4800000 ratio=2083.3
+REALLOC matrix_n=10000 matrix_bytes=100000000 ok=1
+REALADJ n=100000 m=300000 arcs=600000

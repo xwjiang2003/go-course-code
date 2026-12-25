@@ -1,0 +1,14 @@
+=== RUN   TestProbeFacts
+--- PASS: TestProbeFacts (0.00s)
+=== RUN   TestTraceInvariants
+--- PASS: TestTraceInvariants (0.00s)
+=== RUN   TestBenchMedians
+--- PASS: TestBenchMedians (0.00s)
+=== RUN   TestRandomBruteForce
+--- PASS: TestRandomBruteForce (0.01s)
+=== RUN   TestAllPass
+    verify_test.go:295: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds27-graph	1.363s
+?   	ds27-graph/cmd/probe	[no test files]
