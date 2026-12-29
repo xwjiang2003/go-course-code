@@ -54,4 +54,7 @@ func main() {
 	same := fmt.Sprintf("%v", a) == fmt.Sprintf("%v", b)
 	fmt.Printf("SAME_TREE %v\n", same)
 	fmt.Printf("DIFF_FROM_DIJK %v\n", fmt.Sprintf("%v", a) != fmt.Sprintf("%v", ds29.SortEdges(dt)))
+	if err := ds29.WriteTrace("trace.json"); err != nil {
+		panic(err)
+	}
 }
