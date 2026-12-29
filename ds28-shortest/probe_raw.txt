@@ -1,0 +1,17 @@
+MAIN dist=[0 3 2 8 10 10] prev=[-1 2 0 1 3 3] order=[0 2 1 3 4 5] scans=36
+MAIN_HEAP dist=[0 3 2 8 10 10] prev=[-1 2 0 1 3 3] order=[0 2 1 3 5 4] pushes=9 pops=9 stales=3 relaxOK=8
+MAIN_PATH [0 2 1 3 5]
+ROUND 1 lock=0 dist=[0 4 2 1000000000000000 1000000000000000 1000000000000000] ups=0->1:1000000000000000->4,0->2:1000000000000000->2
+ROUND 2 lock=2 dist=[0 3 2 10 12 1000000000000000] ups=2->1:4->3,2->3:1000000000000000->10,2->4:1000000000000000->12
+ROUND 3 lock=1 dist=[0 3 2 8 12 1000000000000000] ups=1->3:10->8
+ROUND 4 lock=3 dist=[0 3 2 8 10 10] ups=3->4:12->10,3->5:1000000000000000->10
+ROUND 5 lock=4 dist=[0 3 2 8 10 10] ups=
+ROUND 6 lock=5 dist=[0 3 2 8 10 10] ups=
+NEG_DIJ dist=[0 2 3 3] prev=[-1 0 0 1] order=[0 1 2 3] refused=2->1:1<2
+NEG_BF dist=[0 1 3 2] prev=[-1 2 0 1] negCycle=false checks=16
+NEG_ROUND 1 changed=true check=false dist=[0 2 3 1000000000000000]
+NEG_ROUND 2 changed=true check=false dist=[0 1 3 3]
+NEG_ROUND 3 changed=true check=false dist=[0 1 3 2]
+NEG_ROUND 4 changed=false check=true dist=[0 1 3 2]
+NEG_PATH [0 2 1 3]
+CYCLE negCycle=true rounds=4 checks=16 lastChanged=true

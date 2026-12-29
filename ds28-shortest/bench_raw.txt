@@ -1,0 +1,52 @@
+goos: windows
+goarch: amd64
+pkg: ds28-shortest
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkDijkstra/Naive/n1000-12         	     430	    571915 ns/op	    9216 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n1000-12         	     424	    591237 ns/op	    9216 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n1000-12         	     428	    579312 ns/op	    9216 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n1000-12         	     393	    581760 ns/op	    9216 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n1000-12         	     422	    579999 ns/op	    9216 B/op	       2 allocs/op
+BenchmarkDijkstra/Heap/n1000-12          	    2510	    100815 ns/op	   46058 B/op	    2120 allocs/op
+BenchmarkDijkstra/Heap/n1000-12          	    2534	     99923 ns/op	   46056 B/op	    2120 allocs/op
+BenchmarkDijkstra/Heap/n1000-12          	    2614	     99569 ns/op	   46056 B/op	    2120 allocs/op
+BenchmarkDijkstra/Heap/n1000-12          	    2866	     97722 ns/op	   46056 B/op	    2120 allocs/op
+BenchmarkDijkstra/Heap/n1000-12          	    2239	     97563 ns/op	   46056 B/op	    2120 allocs/op
+BenchmarkDijkstra/Naive/n3000-12         	      58	   5336766 ns/op	   27648 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n3000-12         	      56	   4894350 ns/op	   27648 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n3000-12         	      54	   4575613 ns/op	   27648 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n3000-12         	      55	   4567136 ns/op	   27648 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n3000-12         	      60	   4676355 ns/op	   27648 B/op	       2 allocs/op
+BenchmarkDijkstra/Heap/n3000-12          	     652	    375341 ns/op	  133992 B/op	    6337 allocs/op
+BenchmarkDijkstra/Heap/n3000-12          	     644	    378504 ns/op	  133992 B/op	    6337 allocs/op
+BenchmarkDijkstra/Heap/n3000-12          	     628	    400485 ns/op	  133992 B/op	    6337 allocs/op
+BenchmarkDijkstra/Heap/n3000-12          	     607	    369015 ns/op	  133992 B/op	    6337 allocs/op
+BenchmarkDijkstra/Heap/n3000-12          	     651	    393562 ns/op	  133992 B/op	    6337 allocs/op
+BenchmarkDijkstra/Naive/n10000-12        	       5	  47596720 ns/op	   92160 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n10000-12        	       5	  48186880 ns/op	   92160 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n10000-12        	       5	  47239140 ns/op	   92160 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n10000-12        	       5	  47302060 ns/op	   92160 B/op	       2 allocs/op
+BenchmarkDijkstra/Naive/n10000-12        	       5	  48598920 ns/op	   92160 B/op	       2 allocs/op
+BenchmarkDijkstra/Heap/n10000-12         	     160	   1441911 ns/op	  446600 B/op	   20933 allocs/op
+BenchmarkDijkstra/Heap/n10000-12         	     159	   1475796 ns/op	  446600 B/op	   20933 allocs/op
+BenchmarkDijkstra/Heap/n10000-12         	     159	   1490520 ns/op	  446600 B/op	   20933 allocs/op
+BenchmarkDijkstra/Heap/n10000-12         	     168	   1453603 ns/op	  446600 B/op	   20933 allocs/op
+BenchmarkDijkstra/Heap/n10000-12         	     163	   1446140 ns/op	  446600 B/op	   20933 allocs/op
+BenchmarkBF/n100-12                      	  178492	      1230 ns/op	     896 B/op	       1 allocs/op
+BenchmarkBF/n100-12                      	  190011	      1222 ns/op	     896 B/op	       1 allocs/op
+BenchmarkBF/n100-12                      	  188254	      1193 ns/op	     896 B/op	       1 allocs/op
+BenchmarkBF/n100-12                      	  197127	      1231 ns/op	     896 B/op	       1 allocs/op
+BenchmarkBF/n100-12                      	  233772	      1207 ns/op	     896 B/op	       1 allocs/op
+BenchmarkBF/n1000-12                     	   12158	     19853 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkBF/n1000-12                     	   12110	     19527 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkBF/n1000-12                     	   10000	     20492 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkBF/n1000-12                     	   10000	     22173 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkBF/n1000-12                     	   12397	     19540 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkBF/n3000-12                     	    1831	    119347 ns/op	   24576 B/op	       1 allocs/op
+BenchmarkBF/n3000-12                     	    1923	    121064 ns/op	   24576 B/op	       1 allocs/op
+BenchmarkBF/n3000-12                     	    1896	    117225 ns/op	   24576 B/op	       1 allocs/op
+BenchmarkBF/n3000-12                     	    2106	    120918 ns/op	   24576 B/op	       1 allocs/op
+BenchmarkBF/n3000-12                     	    1833	    121925 ns/op	   24576 B/op	       1 allocs/op
+PASS
+ok  	ds28-shortest	16.307s
+?   	ds28-shortest/cmd/probe	[no test files]
