@@ -1,0 +1,14 @@
+=== RUN   TestProbeFacts
+--- PASS: TestProbeFacts (0.00s)
+=== RUN   TestTraceInvariants
+--- PASS: TestTraceInvariants (1.18s)
+=== RUN   TestRandomCrossCheck
+--- PASS: TestRandomCrossCheck (0.00s)
+=== RUN   TestBenchMedians
+--- PASS: TestBenchMedians (0.00s)
+=== RUN   TestAllPass
+    verify_test.go:233: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds31-bfs	2.158s
+?   	ds31-bfs/cmd/probe	[no test files]

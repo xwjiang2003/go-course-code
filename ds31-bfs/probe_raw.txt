@@ -1,0 +1,41 @@
+WORDS 16 hot dot dog dig lot log cog hit hog hop top bog big bid hid dim
+EDGES 27
+ADJ hot dot hit hog hop lot
+ADJ dot dog hot lot
+ADJ dog bog cog dig dot hog log
+ADJ dig big dim dog
+ADJ lot dot hot log
+ADJ log bog cog dog hog lot
+ADJ cog bog dog hog log
+ADJ hit hid hot
+ADJ hog bog cog dog hop hot log
+ADJ hop hog hot top
+ADJ top hop
+ADJ bog big cog dog hog log
+ADJ big bid bog dig
+ADJ bid big hid
+ADJ hid bid hit
+ADJ dim dig
+PAIR_COMPARES 120 WILD_COMPARES 27 BUCKETS 29
+BUCKET *ot dot hot lot
+BUCKET *og bog cog dog hog log
+BUCKET d*g dig dog
+BUCKET *it hit
+BFS_LEVEL 0 nodes=dot hit hog hop lot queue=dot hit hog hop lot
+BFS_LEVEL 1 nodes=dog queue=hit hog hop lot dog
+BFS_LEVEL 1 nodes=hid queue=hog hop lot dog hid
+BFS_LEVEL 1 nodes=bog cog log queue=hop lot dog hid bog cog log
+BFS_LEVEL 1 nodes=top queue=lot dog hid bog cog log top
+BFS_LEVEL 1 nodes= queue=dog hid bog cog log top
+BFS_LEVEL 2 nodes=dig queue=hid bog cog log top dig
+BFS_LEVEL 2 nodes=bid queue=bog cog log top dig bid
+BFS_LEVEL 2 nodes=big queue=cog log top dig bid big
+BFS_LEVEL 2 nodes= queue=log top dig bid big
+BFS_LEVEL 2 nodes= queue=top dig bid big
+BFS_LEVEL 2 nodes= queue=dig bid big
+BFS_LEVEL 3 nodes=dim queue=bid big dim
+BFS_RESULT expanded=13 found=true level=3 path=hot -> dot -> dog -> dig
+BI_ROUND 1 frontAdd=dot hit hog hop lot backAdd=big dim dog meet=
+BI_ROUND 2 frontAdd=dog hid bog cog log top backAdd= meet=dog
+BI_RESULT expanded=7 found=true meet=dog path=hot -> dot -> dog -> dig
+LARGE n=17576 pairCompares=154449100 wildCompares=659100 bfsDist=3 biDist=3 bfsExpanded=4033 biExpanded=77

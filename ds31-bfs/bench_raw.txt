@@ -1,0 +1,57 @@
+goos: windows
+goarch: amd64
+pkg: ds31-bfs
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkPairBuild200-12     	    3123	     77341 ns/op	   11033 B/op	       8 allocs/op
+BenchmarkPairBuild200-12     	    4281	     71858 ns/op	   11032 B/op	       8 allocs/op
+BenchmarkPairBuild200-12     	    3735	     72062 ns/op	   11032 B/op	       8 allocs/op
+BenchmarkPairBuild200-12     	    5168	     71482 ns/op	   11032 B/op	       8 allocs/op
+BenchmarkPairBuild200-12     	    4572	     76825 ns/op	   11032 B/op	       8 allocs/op
+BenchmarkPairBuild1000-12    	     132	   1833134 ns/op	  158512 B/op	    2044 allocs/op
+BenchmarkPairBuild1000-12    	     145	   1832062 ns/op	  158512 B/op	    2044 allocs/op
+BenchmarkPairBuild1000-12    	     132	   1781105 ns/op	  158512 B/op	    2044 allocs/op
+BenchmarkPairBuild1000-12    	     129	   1892133 ns/op	  158512 B/op	    2044 allocs/op
+BenchmarkPairBuild1000-12    	     175	   1498365 ns/op	  158512 B/op	    2044 allocs/op
+BenchmarkPairBuild5000-12    	       6	  34264483 ns/op	 5416618 B/op	   29976 allocs/op
+BenchmarkPairBuild5000-12    	       6	  37005317 ns/op	 5413296 B/op	   29973 allocs/op
+BenchmarkPairBuild5000-12    	       7	  33311286 ns/op	 5413261 B/op	   29973 allocs/op
+BenchmarkPairBuild5000-12    	       6	  35564433 ns/op	 5413280 B/op	   29973 allocs/op
+BenchmarkPairBuild5000-12    	       7	  33306243 ns/op	 5413291 B/op	   29973 allocs/op
+BenchmarkWildBuild200-12     	    2354	    100748 ns/op	  115200 B/op	    1227 allocs/op
+BenchmarkWildBuild200-12     	    2541	     97796 ns/op	  115200 B/op	    1227 allocs/op
+BenchmarkWildBuild200-12     	    2503	     98334 ns/op	  115200 B/op	    1227 allocs/op
+BenchmarkWildBuild200-12     	    2589	    112307 ns/op	  115200 B/op	    1227 allocs/op
+BenchmarkWildBuild200-12     	    2091	    106954 ns/op	  115201 B/op	    1227 allocs/op
+BenchmarkWildBuild1000-12    	     235	    872999 ns/op	  737261 B/op	    9124 allocs/op
+BenchmarkWildBuild1000-12    	     270	    889501 ns/op	  737262 B/op	    9124 allocs/op
+BenchmarkWildBuild1000-12    	     264	    777384 ns/op	  737261 B/op	    9124 allocs/op
+BenchmarkWildBuild1000-12    	     314	    754578 ns/op	  737262 B/op	    9124 allocs/op
+BenchmarkWildBuild1000-12    	     321	    844952 ns/op	  737261 B/op	    9124 allocs/op
+BenchmarkWildBuild5000-12    	      12	  23692483 ns/op	10578245 B/op	  107831 allocs/op
+BenchmarkWildBuild5000-12    	       9	  30114433 ns/op	10551578 B/op	  107830 allocs/op
+BenchmarkWildBuild5000-12    	      10	  35968790 ns/op	10606624 B/op	  107833 allocs/op
+BenchmarkWildBuild5000-12    	       6	  38130650 ns/op	10651045 B/op	  107836 allocs/op
+BenchmarkWildBuild5000-12    	       9	  23009956 ns/op	10581872 B/op	  107832 allocs/op
+BenchmarkBFSearch2000-12     	    2072	    110585 ns/op	   36168 B/op	      21 allocs/op
+BenchmarkBFSearch2000-12     	    2114	    157622 ns/op	   36168 B/op	      21 allocs/op
+BenchmarkBFSearch2000-12     	    2390	    106796 ns/op	   36168 B/op	      21 allocs/op
+BenchmarkBFSearch2000-12     	    1669	    141889 ns/op	   36168 B/op	      21 allocs/op
+BenchmarkBFSearch2000-12     	    1783	    117793 ns/op	   36168 B/op	      21 allocs/op
+BenchmarkBiSearch2000-12     	     633	    801954 ns/op	  150256 B/op	      66 allocs/op
+BenchmarkBiSearch2000-12     	     607	    591790 ns/op	  150256 B/op	      66 allocs/op
+BenchmarkBiSearch2000-12     	     430	    700820 ns/op	  150256 B/op	      66 allocs/op
+BenchmarkBiSearch2000-12     	     510	    544673 ns/op	  150257 B/op	      66 allocs/op
+BenchmarkBiSearch2000-12     	     235	   2126187 ns/op	  150256 B/op	      66 allocs/op
+BenchmarkBFSearchAll-12      	      33	   7346245 ns/op	 2937240 B/op	     163 allocs/op
+BenchmarkBFSearchAll-12      	      42	   8163157 ns/op	 2937240 B/op	     163 allocs/op
+BenchmarkBFSearchAll-12      	      49	   7571557 ns/op	 2937240 B/op	     163 allocs/op
+BenchmarkBFSearchAll-12      	      51	  10805739 ns/op	 2937240 B/op	     163 allocs/op
+BenchmarkBFSearchAll-12      	      49	   7256682 ns/op	 2937241 B/op	     163 allocs/op
+BenchmarkBiSearchAll-12      	     703	    366159 ns/op	  442576 B/op	      63 allocs/op
+BenchmarkBiSearchAll-12      	     799	    300617 ns/op	  442576 B/op	      63 allocs/op
+BenchmarkBiSearchAll-12      	     775	    271197 ns/op	  442576 B/op	      63 allocs/op
+BenchmarkBiSearchAll-12      	     675	    300709 ns/op	  442583 B/op	      63 allocs/op
+BenchmarkBiSearchAll-12      	     602	    370306 ns/op	  442439 B/op	      62 allocs/op
+PASS
+ok  	ds31-bfs	29.153s
+?   	ds31-bfs/cmd/probe	[no test files]
