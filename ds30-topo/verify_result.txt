@@ -1,0 +1,14 @@
+=== RUN   TestProbeFacts
+--- PASS: TestProbeFacts (0.00s)
+=== RUN   TestTraceInvariants
+--- PASS: TestTraceInvariants (0.00s)
+=== RUN   TestRandomCrossCheck
+--- PASS: TestRandomCrossCheck (0.01s)
+=== RUN   TestBenchMedians
+--- PASS: TestBenchMedians (0.00s)
+=== RUN   TestAllPass
+    verify_test.go:325: RESULT: ALL PASS
+--- PASS: TestAllPass (0.00s)
+PASS
+ok  	ds30-topo	1.120s
+?   	ds30-topo/cmd/probe	[no test files]
