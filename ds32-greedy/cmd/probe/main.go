@@ -72,6 +72,15 @@ func main() {
 	fmt.Printf("KNAP cap=%d items=%v greedy=%s:%d dp=%s:%d gap=%d\n",
 		k.Capacity, k.Items, strings.Join(k.GreedyPick, ","), k.GreedyVal,
 		strings.Join(k.DPPick, ","), k.DPVal, k.Gap)
+	rows := make([]string, 0, len(k.Table))
+	for _, row := range k.Table {
+		cells := make([]string, 0, len(row))
+		for _, v := range row {
+			cells = append(cells, fmt.Sprintf("%d", v))
+		}
+		rows = append(rows, strings.Join(cells, " "))
+	}
+	fmt.Println("KNAP_TABLE", strings.Join(rows, "|"))
 	c := t.Coin
 	fmt.Printf("COIN denoms=%v target=%d greedy=%v cnt=%d dp=%d\n",
 		c.Denoms, c.Target, c.Greedy, c.GreedyCnt, c.DPCnt)

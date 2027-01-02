@@ -54,6 +54,7 @@ func TestProbeFacts(t *testing.T) {
 		"HUFF_CODES a=0(45*1=45),b=101(13*3=39),c=100(12*3=36),d=111(16*3=48),e=1101(9*4=36),f=1100(5*4=20)",
 		"HUFF_WPL 224 FIXED_EACH 3 FIXED_BITS 300 SAVED_PCT 25.33 PUSHES 11 POPS 10",
 		"KNAP cap=10 items=[{X 6 12 2} {Y 5 9 1.8} {Z 5 9 1.8}] greedy=X:12 dp=Y,Z:18 gap=6",
+		"KNAP_TABLE 0 0 0 0 0 0 0 0 0 0 0|0 0 0 0 0 0 12 12 12 12 12|0 0 0 0 0 9 12 12 12 12 12|0 0 0 0 0 9 12 12 12 12 18",
 		"COIN denoms=[1 3 4] target=6 greedy=[4 1 1] cnt=3 dp=2",
 		"TRACE_OK",
 	}

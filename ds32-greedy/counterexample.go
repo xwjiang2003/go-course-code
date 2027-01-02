@@ -14,6 +14,7 @@ type Item struct {
 type KnapResult struct {
 	Capacity   int      `json:"capacity"`
 	Items      []Item   `json:"items"`
+	Table      [][]int  `json:"table"` // table[i][w] = 前 i 个物品、容量 w 的最大价值
 	GreedyPick []string `json:"greedyPick"`
 	GreedyVal  int      `json:"greedyVal"`
 	DPPick     []string `json:"dpPick"`
@@ -52,23 +53,30 @@ func knapSolve(cap int, items []Item) KnapResult {
 			left -= it.Weight
 		}
 	}
-	// 0-1 背包 DP：dp[w] = 容量不超过 w 的最大价值，choice[w] 记录选中组合
+	// 0-1 背包二维 DP 表：table[i][w] = 前 i 个物品、容量 w 的最大价值
 	n := len(items)
-	dp := make([]int, cap+1)
-	choice := make([][]string, cap+1)
-	for i := 0; i < n; i++ {
-		it := items[i]
-		for w := cap; w >= it.Weight; w-- {
-			cand := dp[w-it.Weight] + it.Value
-			if cand > dp[w] {
-				dp[w] = cand
-				choice[w] = append(append([]string(nil), choice[w-it.Weight]...), it.Name)
+	table := make([][]int, n+1)
+	for i := range table {
+		table[i] = make([]int, cap+1)
+	}
+	for i, it := range items {
+		for w := 0; w <= cap; w++ {
+			table[i+1][w] = table[i][w]
+			if w >= it.Weight && table[i][w-it.Weight]+it.Value > table[i+1][w] {
+				table[i+1][w] = table[i][w-it.Weight] + it.Value
 			}
 		}
 	}
-	sort.Strings(choice[cap])
-	res.DPVal = dp[cap]
-	res.DPPick = choice[cap]
+	res.Table = table
+	res.DPVal = table[n][cap]
+	w := cap
+	for i := n; i >= 1; i-- {
+		if table[i][w] != table[i-1][w] {
+			res.DPPick = append(res.DPPick, items[i-1].Name)
+			w -= items[i-1].Weight
+		}
+	}
+	sort.Strings(res.DPPick)
 	res.Gap = res.DPVal - res.GreedyVal
 	return res
 }
