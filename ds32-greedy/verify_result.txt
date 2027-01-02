@@ -1,0 +1,11 @@
+=== RUN   TestProbeFacts
+--- PASS: TestProbeFacts (0.00s)
+=== RUN   TestTraceInvariants
+--- PASS: TestTraceInvariants (0.00s)
+=== RUN   TestRandomCrossCheck
+--- PASS: TestRandomCrossCheck (0.01s)
+=== RUN   TestBenchMedians
+--- PASS: TestBenchMedians (0.00s)
+PASS
+ok  	ds32-greedy	1.014s
+?   	ds32-greedy/cmd/probe	[no test files]

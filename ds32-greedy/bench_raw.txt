@@ -1,0 +1,77 @@
+goos: windows
+goarch: amd64
+pkg: ds32-greedy
+cpu: Intel(R) Core(TM) Ultra 5 338H
+BenchmarkInterval/Greedy_n20-12         	  251214	      1018 ns/op	     808 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n20-12         	  257122	       878.3 ns/op	     808 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n20-12         	  284370	       942.1 ns/op	     808 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n20-12         	  251430	       919.3 ns/op	     808 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n20-12         	  282951	       908.0 ns/op	     808 B/op	       4 allocs/op
+BenchmarkInterval/DP_n20-12             	  260719	       992.7 ns/op	     984 B/op	       5 allocs/op
+BenchmarkInterval/DP_n20-12             	  230580	      1084 ns/op	     984 B/op	       5 allocs/op
+BenchmarkInterval/DP_n20-12             	  269772	      1123 ns/op	     984 B/op	       5 allocs/op
+BenchmarkInterval/DP_n20-12             	  250801	      1033 ns/op	     984 B/op	       5 allocs/op
+BenchmarkInterval/DP_n20-12             	  260154	       994.3 ns/op	     984 B/op	       5 allocs/op
+BenchmarkInterval/Greedy_n100-12        	   42013	      5122 ns/op	    3560 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n100-12        	   49695	      5203 ns/op	    3560 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n100-12        	   47020	      4976 ns/op	    3560 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n100-12        	   47806	      5377 ns/op	    3560 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n100-12        	   44888	      5046 ns/op	    3560 B/op	       4 allocs/op
+BenchmarkInterval/DP_n100-12            	   40938	      5785 ns/op	    4456 B/op	       5 allocs/op
+BenchmarkInterval/DP_n100-12            	   43158	      6690 ns/op	    4456 B/op	       5 allocs/op
+BenchmarkInterval/DP_n100-12            	   42112	      5429 ns/op	    4456 B/op	       5 allocs/op
+BenchmarkInterval/DP_n100-12            	   43580	      5414 ns/op	    4456 B/op	       5 allocs/op
+BenchmarkInterval/DP_n100-12            	   43983	      5845 ns/op	    4456 B/op	       5 allocs/op
+BenchmarkInterval/Greedy_n500-12        	    7119	     41422 ns/op	   16488 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n500-12        	    7899	     37102 ns/op	   16488 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n500-12        	    7953	     35784 ns/op	   16488 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n500-12        	    6698	     35924 ns/op	   16488 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n500-12        	    7800	     35768 ns/op	   16488 B/op	       4 allocs/op
+BenchmarkInterval/DP_n500-12            	    6736	     40553 ns/op	   20584 B/op	       5 allocs/op
+BenchmarkInterval/DP_n500-12            	    6336	     40319 ns/op	   20584 B/op	       5 allocs/op
+BenchmarkInterval/DP_n500-12            	    6284	     81130 ns/op	   20584 B/op	       5 allocs/op
+BenchmarkInterval/DP_n500-12            	    2233	    116176 ns/op	   20584 B/op	       5 allocs/op
+BenchmarkInterval/DP_n500-12            	    2072	    109101 ns/op	   20584 B/op	       5 allocs/op
+BenchmarkInterval/Greedy_n2000-12       	     558	    555564 ns/op	   65640 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n2000-12       	     382	    721993 ns/op	   65640 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n2000-12       	     462	    499718 ns/op	   65640 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n2000-12       	     475	    581752 ns/op	   65640 B/op	       4 allocs/op
+BenchmarkInterval/Greedy_n2000-12       	     445	    529943 ns/op	   65640 B/op	       4 allocs/op
+BenchmarkInterval/DP_n2000-12           	     356	    711933 ns/op	   82024 B/op	       5 allocs/op
+BenchmarkInterval/DP_n2000-12           	     367	    654087 ns/op	   82024 B/op	       5 allocs/op
+BenchmarkInterval/DP_n2000-12           	     364	    816679 ns/op	   82024 B/op	       5 allocs/op
+BenchmarkInterval/DP_n2000-12           	     403	    700615 ns/op	   82024 B/op	       5 allocs/op
+BenchmarkInterval/DP_n2000-12           	     402	    829505 ns/op	   82024 B/op	       5 allocs/op
+BenchmarkHuffman/Heap_n100-12           	   10000	     36682 ns/op	   18512 B/op	     308 allocs/op
+BenchmarkHuffman/Heap_n100-12           	    8110	     35290 ns/op	   18512 B/op	     308 allocs/op
+BenchmarkHuffman/Heap_n100-12           	    7291	     45925 ns/op	   18512 B/op	     308 allocs/op
+BenchmarkHuffman/Heap_n100-12           	   10000	     64662 ns/op	   18512 B/op	     308 allocs/op
+BenchmarkHuffman/Heap_n100-12           	    5866	     43167 ns/op	   18512 B/op	     308 allocs/op
+BenchmarkHuffman/Linear_n100-12         	   14649	     16408 ns/op	     896 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n100-12         	   14584	     16240 ns/op	     896 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n100-12         	   14046	     16143 ns/op	     896 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n100-12         	   14473	     16699 ns/op	     896 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n100-12         	   14742	     16459 ns/op	     896 B/op	       1 allocs/op
+BenchmarkHuffman/Heap_n1000-12          	     351	    713707 ns/op	  181472 B/op	    3011 allocs/op
+BenchmarkHuffman/Heap_n1000-12          	     319	    749146 ns/op	  181472 B/op	    3011 allocs/op
+BenchmarkHuffman/Heap_n1000-12          	     312	    793549 ns/op	  181472 B/op	    3011 allocs/op
+BenchmarkHuffman/Heap_n1000-12          	     337	    699847 ns/op	  181472 B/op	    3011 allocs/op
+BenchmarkHuffman/Heap_n1000-12          	     349	    727049 ns/op	  181472 B/op	    3011 allocs/op
+BenchmarkHuffman/Linear_n1000-12        	     163	   1553329 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n1000-12        	     162	   1464783 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n1000-12        	     139	   1581409 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n1000-12        	     184	   1465194 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n1000-12        	     160	   1544885 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHuffman/Heap_n5000-12          	      46	   5160585 ns/op	  974693 B/op	   15016 allocs/op
+BenchmarkHuffman/Heap_n5000-12          	      49	   5046178 ns/op	  974691 B/op	   15016 allocs/op
+BenchmarkHuffman/Heap_n5000-12          	      48	   5049156 ns/op	  974690 B/op	   15016 allocs/op
+BenchmarkHuffman/Heap_n5000-12          	      50	   5343376 ns/op	  974688 B/op	   15016 allocs/op
+BenchmarkHuffman/Heap_n5000-12          	      44	   5137284 ns/op	  974696 B/op	   15016 allocs/op
+BenchmarkHuffman/Linear_n5000-12        	       7	  30949671 ns/op	   40960 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n5000-12        	       7	  31665414 ns/op	   40960 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n5000-12        	       7	  33117129 ns/op	   40960 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n5000-12        	       7	  39637857 ns/op	   40960 B/op	       1 allocs/op
+BenchmarkHuffman/Linear_n5000-12        	       6	  38254317 ns/op	   40960 B/op	       1 allocs/op
+PASS
+ok  	ds32-greedy	23.354s
+?   	ds32-greedy/cmd/probe	[no test files]
